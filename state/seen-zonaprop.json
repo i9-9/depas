@@ -2446,6 +2446,14 @@
    "price": 125000,
    "url": "https://www.zonaprop.com.ar/propiedades/clasificado/veclapin-alquiler-3-ambientes-belgrano-doble-balcon-cochera-60819442.html",
    "zone": "Belgrano"
+  },
+  "zonaprop:60820015": {
+   "first_seen": "2026-11-29T19:45:48+00:00",
+   "key": "cuba 2500|135000|62|3",
+   "place": "cuba 2500|60|3",
+   "price": 135000,
+   "url": "https://www.zonaprop.com.ar/propiedades/clasificado/veclapin-departamento-en-belgrano-r-60820015.html",
+   "zone": "Belgrano"
   }
  },
  "meta": {

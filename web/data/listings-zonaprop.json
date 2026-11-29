@@ -1,5 +1,5 @@
 {
- "last_change": "2026-11-27T20:29:10+00:00",
+ "last_change": "2026-11-29T19:45:48+00:00",
  "listings": [
   {
    "active": true,
@@ -2570,12 +2570,11 @@
    "reno_usd_m2": 375,
    "roi_base": 0.2179,
    "roi_hard": 0.0605,
-   "score": 4,
+   "score": 3,
    "seventy_offer_usd": 112280,
    "site": "zonaprop",
    "tags": [
     "m² sin verificar",
-    "metro barato",
     "aire amplio"
    ],
    "title": "Ubicado sobre la reconocida Blanco Encalada, en el corazón de Belgrano R, este departament",
@@ -4109,7 +4108,7 @@
    "area_covered": null,
    "area_semi": null,
    "area_total": 59.0,
-   "blurb": "USD 123.000\n$ 171.000 Expensas\n59 m² tot.\n3 amb.\n2 dorm.\n1 baño\nPalpa 2900\nColegiales, Capital Federal\n3 ambientes al contrafrente en excelente ubicación residencial Y A 2 cuadras de avda. Federico lacroze! Súper luminoso! Living - comedor con salida A balcón angosto! Dormitorios con placard (uno al contrafrente Y otro lateral)! Cocina equipada + lavadero separado! Baño completo! Buen estado general! Vení A visitarlo!\nContactar",
+   "blurb": "USD 123.000\n$ 171.000 Expensas\n59 m² tot.\n3 amb.\n2 dorm.\n1 baño\nPalpa 2900\nColegiales, Capital Federal\n3 ambientes al contrafrente en excelente ubicación residencial Y A 2 cuadras de avda. Federico lacroze! Súper luminoso! Living - comedor con salida A balcón angosto! Dormitorios con placard (uno al contrafrente Y otro lateral)! Cocina equipada + lavadero separado! Baño completo! Buen estado general! Vení A visitarlo!\nWhatsApp\nContactar",
    "breakeven_exit_usd_m2": null,
    "closing_ref_usd": 118203,
    "cochera": null,
@@ -7245,7 +7244,7 @@
    "zone": ""
   },
   {
-   "active": true,
+   "active": false,
    "address": "Uriburu  al 1200",
    "address_unverified": false,
    "air_usd": -11500,
@@ -7265,7 +7264,7 @@
    "expensas_ars": 207000,
    "expensas_text": "$ 207.000 Expensas",
    "first_seen": "2026-10-10T01:45:22+00:00",
-   "gone_at": null,
+   "gone_at": "2026-11-29T19:45:48+00:00",
    "id": "zonaprop:60118859",
    "max_offer_usd": 92007,
    "neto_base_usd": -26206,
@@ -9144,7 +9143,7 @@
    "zone_unverified": false
   },
   {
-   "active": true,
+   "active": false,
    "address": "Charlone al 600",
    "address_unverified": false,
    "air_usd": null,
@@ -9164,7 +9163,7 @@
    "expensas_ars": null,
    "expensas_text": "",
    "first_seen": "2026-11-07T18:23:42+00:00",
-   "gone_at": null,
+   "gone_at": "2026-11-29T19:45:48+00:00",
    "id": "zonaprop:60277337",
    "max_offer_usd": null,
    "neto_base_usd": null,
@@ -10544,7 +10543,7 @@
    "area_covered": null,
    "area_semi": null,
    "area_total": 63.0,
-   "blurb": "USD 135.000\n$ 150.000 Expensas\n63 m² tot.\n3 amb.\n2 dorm.\n1 baño\nAv. Federico Lacroze al 3700\nChacarita, Capital Federal\nApto credito Departamento de 3 amb. Con balcón - baño y cocina a nuevoDepartamento de 3 ambientes al contrafrente con balcón corrido y vista abierta a pulmón de manzana. Al ingresar, un espacio de recepción organiza la circulación hacia los distintos ambientes. El living comedor cuenta con salida a un amplio balcón corrido, actualmente incorporado mediante un cerramiento vidria",
+   "blurb": "USD 135.000\n$ 150.000 Expensas\n63 m² tot.\n3 amb.\n2 dorm.\n1 baño\nAv. Federico Lacroze al 3700\nChacarita, Capital Federal\nVenta | departamento 3 ambientes con balcón | apto créditodepartamento de 3 ambientes al contrafrente, con balcón corrido y vista abierta al pulmón de manzana, ubicado en una excelente zona de Chacarita. La unidad cuenta con un cómodo living comedor con salida a un amplio balcón corrido con cerramiento vidriado, que aporta luminosidad y permite aprovecharlo como un espacio adic",
    "breakeven_exit_usd_m2": null,
    "closing_ref_usd": 129735,
    "cochera": null,
@@ -10560,7 +10559,7 @@
    "neto_base_usd": null,
    "neto_hard_usd": null,
    "old_price": null,
-   "photo": "https://imgar.zonapropcdn.com/avisos/1/00/60/35/78/29/720x532/2083456374.jpg",
+   "photo": "https://imgar.zonapropcdn.com/avisos/1/00/60/35/78/29/720x532/2083456422.jpg",
    "piso": null,
    "price": 135000,
    "price_drops": 0,
@@ -10581,7 +10580,7 @@
     "m² sin verificar",
     "sobre presupuesto"
    ],
-   "title": "Apto credito Departamento de 3 amb. Con balcón - baño y cocina a nuevoDepartamento de 3 am",
+   "title": "Venta | departamento 3 ambientes con balcón | apto créditodepartamento de 3 ambientes al c",
    "url": "https://www.zonaprop.com.ar/propiedades/clasificado/veclapin-venta-depto-3-ambientes-con-balcon-bano-y-cocina-60357829.html",
    "usd_per_m2": 2143,
    "vs_median_n": 19,
@@ -10954,7 +10953,7 @@
    "zone": "Barrio Norte"
   },
   {
-   "active": true,
+   "active": false,
    "address": "FRENCH 2700",
    "address_unverified": false,
    "air_usd": 1125,
@@ -10974,7 +10973,7 @@
    "expensas_ars": 290000,
    "expensas_text": "$ 290.000 Expensas",
    "first_seen": "2026-10-10T04:06:21+00:00",
-   "gone_at": null,
+   "gone_at": "2026-11-29T19:45:48+00:00",
    "id": "zonaprop:60393807",
    "max_offer_usd": 104095,
    "neto_base_usd": -15067,
@@ -14147,7 +14146,7 @@
    "zone_unverified": false
   },
   {
-   "active": true,
+   "active": false,
    "address": "Guevara al 200",
    "address_unverified": false,
    "air_usd": null,
@@ -14167,7 +14166,7 @@
    "expensas_ars": 160000,
    "expensas_text": "$ 160.000 Expensas",
    "first_seen": "2026-11-26T20:43:22+00:00",
-   "gone_at": null,
+   "gone_at": "2026-11-29T19:45:48+00:00",
    "id": "zonaprop:60741329",
    "max_offer_usd": null,
    "neto_base_usd": null,
@@ -14547,7 +14546,7 @@
    "zone_unverified": false
   },
   {
-   "active": true,
+   "active": false,
    "address": "Blanco Encalada 2300",
    "address_unverified": false,
    "air_usd": 28350,
@@ -14567,7 +14566,7 @@
    "expensas_ars": 180000,
    "expensas_text": "$ 180.000 Expensas",
    "first_seen": "2026-11-27T20:29:10+00:00",
-   "gone_at": null,
+   "gone_at": "2026-11-29T19:45:48+00:00",
    "id": "zonaprop:60816231",
    "max_offer_usd": 125094,
    "neto_base_usd": 11719,
@@ -14776,7 +14775,7 @@
    "zone_unverified": false
   },
   {
-   "active": true,
+   "active": false,
    "address": "Av. Elcano 2700",
    "address_unverified": false,
    "air_usd": null,
@@ -14796,7 +14795,7 @@
    "expensas_ars": 42000,
    "expensas_text": "$ 42.000 Expensas",
    "first_seen": "2026-11-27T20:29:10+00:00",
-   "gone_at": null,
+   "gone_at": "2026-11-29T19:45:48+00:00",
    "id": "zonaprop:60819442",
    "max_offer_usd": null,
    "neto_base_usd": null,
@@ -14829,6 +14828,63 @@
    "usd_per_m2": 1033,
    "vs_median_n": 25,
    "vs_median_pct": -56,
+   "zone": "Belgrano",
+   "zone_unverified": false
+  },
+  {
+   "active": true,
+   "address": "Cuba  al 2500",
+   "address_unverified": false,
+   "air_usd": 52550,
+   "ambientes": 3,
+   "antiguedad_years": null,
+   "area": 62.0,
+   "area_covered": null,
+   "area_semi": null,
+   "area_total": 62.0,
+   "blurb": "USD 135.000\n$ 210.000 Expensas\n62 m² tot.\n3 amb.\n2 dorm.\n1 baño\nCuba  al 2500\nBelgrano, Capital Federal\nExcelente 3 ambientes al frente con balcon (vista verde) todo luz Y sol Living comedor con pisos de parquet2 dormitorios con placard Baño completo con ventilación naturalCocina office/ lavadero independiente2 entradas (principal y de servicio) inmejorable ubicacion A 2 cuadras de av. Cabildo (Metrobús) A 3 cuadras de linea D estacion congreso de tucuman * Toda la información y medidas provista",
+   "breakeven_exit_usd_m2": 3234,
+   "closing_ref_usd": 129735,
+   "cochera": null,
+   "days_seen": 0,
+   "decision": "negociar",
+   "exit_usd_m2": 3400,
+   "expensas_ars": 210000,
+   "expensas_text": "$ 210.000 Expensas",
+   "first_seen": "2026-11-29T19:45:48+00:00",
+   "gone_at": null,
+   "id": "zonaprop:60820015",
+   "max_offer_usd": 143608,
+   "neto_base_usd": 34442,
+   "neto_hard_usd": 9297,
+   "old_price": null,
+   "photo": "https://imgar.zonapropcdn.com/avisos/1/00/60/82/00/15/720x532/2095199860.jpg",
+   "piso": null,
+   "price": 135000,
+   "price_drops": 0,
+   "price_history": [
+    {
+     "date": "2026-11-29T19:45:48+00:00",
+     "price": 135000
+    }
+   ],
+   "price_source": "card",
+   "reno_usd_m2": 375,
+   "roi_base": 0.2077,
+   "roi_hard": 0.0513,
+   "score": 2,
+   "seventy_offer_usd": 124310,
+   "site": "zonaprop",
+   "tags": [
+    "m² sin verificar",
+    "sobre presupuesto",
+    "aire amplio"
+   ],
+   "title": "Excelente 3 ambientes al frente con balcon (vista verde) todo luz Y sol Living comedor con",
+   "url": "https://www.zonaprop.com.ar/propiedades/clasificado/veclapin-departamento-en-belgrano-r-60820015.html",
+   "usd_per_m2": 2177,
+   "vs_median_n": 24,
+   "vs_median_pct": -7,
    "zone": "Belgrano",
    "zone_unverified": false
   }

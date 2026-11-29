@@ -1,5 +1,5 @@
 {
- "last_change": "2026-11-28T03:25:00+00:00",
+ "last_change": "2026-11-29T19:45:48+00:00",
  "listings": [
   {
    "active": true,
@@ -224,7 +224,7 @@
    "zone_unverified": false
   },
   {
-   "active": false,
+   "active": true,
    "address": "Avenida Jorge Newbery 3600",
    "address_unverified": false,
    "air_usd": null,
@@ -238,13 +238,13 @@
    "breakeven_exit_usd_m2": null,
    "closing_ref_usd": 126852,
    "cochera": false,
-   "days_seen": 5,
+   "days_seen": 22,
    "decision": null,
    "exit_usd_m2": null,
    "expensas_ars": 140000,
    "expensas_text": "$ 140.000 expensas",
    "first_seen": "2026-11-07T18:23:42+00:00",
-   "gone_at": "2026-11-13T18:52:12+00:00",
+   "gone_at": null,
    "id": "cabaprop:6a2c1e13ef11909923511ba0",
    "max_offer_usd": null,
    "neto_base_usd": null,
@@ -273,7 +273,7 @@
    "title": "Excelente departamento de 3 amb con balcón al frente. Vista abierta!",
    "url": "https://cabaprop.com.ar/propiedad/6a2c1e13ef11909923511ba0/excelente-departamento-de-3-amb-con-balcon-al-frente-vista-abierta",
    "usd_per_m2": 2563,
-   "vs_median_n": 16,
+   "vs_median_n": 14,
    "vs_median_pct": 19,
    "zone": "Chacarita",
    "zone_unverified": false
@@ -636,7 +636,7 @@
    "neto_base_usd": -12382,
    "neto_hard_usd": -35377,
    "old_price": 140000,
-   "photo": "https://cabaprop.com.ar/media/propiedades/6ac6ac59e1793443d22ce180/img_01M8BFVBVPRX4RTFA8ZH1MZRXK",
+   "photo": "https://cabaprop.com.ar/media/propiedades/6ac6ac59e1793443d22ce180/img_01M8KR6Q9ENZK2TN3GPPQJ0FT4",
    "piso": null,
    "price": 139000,
    "price_drops": 1,
