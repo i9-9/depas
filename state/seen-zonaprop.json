@@ -2454,6 +2454,22 @@
    "price": 135000,
    "url": "https://www.zonaprop.com.ar/propiedades/clasificado/veclapin-departamento-en-belgrano-r-60820015.html",
    "zone": "Belgrano"
+  },
+  "zonaprop:60834389": {
+   "first_seen": "2026-12-01T00:35:06+00:00",
+   "key": "serrano 800|120900|58|2",
+   "place": "serrano 800|60|2",
+   "price": 120900,
+   "url": "https://www.zonaprop.com.ar/propiedades/clasificado/veclapin-venta-departamento-2-ambientes-a-estrenar-en-villa-60834389.html",
+   "zone": "Villa Crespo"
+  },
+  "zonaprop:60843322": {
+   "first_seen": "2026-12-01T00:35:06+00:00",
+   "key": "vera 500|137000|51|2",
+   "place": "vera 500|50|2",
+   "price": 137000,
+   "url": "https://www.zonaprop.com.ar/propiedades/clasificado/veclapin-venta-2-amb-balcon-c-parrilla-vestidor-2-banos-60843322.html",
+   "zone": "Villa Crespo"
   }
  },
  "meta": {
