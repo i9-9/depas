@@ -1,6 +1,35 @@
 {
- "last_change": "2026-11-27T20:29:10+00:00",
+ "last_change": "2026-12-02T09:29:43+00:00",
  "listings": [
+  {
+   "active": true,
+   "address": "Delgado 800",
+   "ambientes": 3,
+   "antiguedad_years": null,
+   "area": 46.0,
+   "area_covered": null,
+   "area_total": 46.0,
+   "blurb": "USD 82.000\n$ 150.000 Expensas\n46 m² tot.\n3 amb.\n2 dorm.\n1 baño\nDelgado 800\nColegiales, Capital Federal\nDepartamento en venta de 3 ambientes en la torre de delgado, piso muy alto, super luminoso Y vista abierta A la ciudad. Posee un living de 4, 40 X 3, 30. dos dormitorios de 3 X 2 Y 3, 2 X 3, 60. cocina de 2, 15 X 1, 60. balcon de 2, 60 X 1, 40. baño completo. para coordinar visitas O por info comunicarse al 4553. 1700 O 1Ver datos\nWhatsApp\nContactar",
+   "expensas_ars": 150000,
+   "expensas_text": "$ 150.000 Expensas",
+   "first_price": 82000,
+   "first_seen": "2026-12-02T09:29:43+00:00",
+   "gone_at": null,
+   "id": "zonaprop:60839410",
+   "lat": null,
+   "lng": null,
+   "photo": "https://imgar.zonapropcdn.com/avisos/1/00/60/83/94/10/720x532/2095661787.jpg",
+   "piso": null,
+   "price": 82000,
+   "price_history": [],
+   "site": "zonaprop",
+   "tags": [
+    "m² sin verificar"
+   ],
+   "title": "Departamento en venta de 3 ambientes en la torre de delgado, piso muy alto, super luminoso",
+   "url": "https://www.zonaprop.com.ar/propiedades/clasificado/veclapin-delgado-826-depto.-3-ambientes-piso-alto-60839410.html",
+   "zone": "Colegiales"
+  },
   {
    "active": true,
    "address": "Delgado 800",

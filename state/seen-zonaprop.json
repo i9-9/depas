@@ -1094,6 +1094,14 @@
    "url": "https://www.zonaprop.com.ar/propiedades/clasificado/veclapin-venta-departamento-3-ambientes-en-recoleta-59974238.html",
    "zone": "Recoleta"
   },
+  "zonaprop:59988117": {
+   "first_seen": "2026-12-02T09:29:43+00:00",
+   "key": "mcal antonio jose de sucre 1500|139999|54|3",
+   "place": "mcal antonio jose de sucre 1500|55|3",
+   "price": 139999,
+   "url": "https://www.zonaprop.com.ar/propiedades/clasificado/veclapin-departamento-3-ambientes-belgrano-c-muy-luminoso-59988117.html",
+   "zone": "Belgrano"
+  },
   "zonaprop:60004482": {
    "first_seen": "2026-10-23T20:47:33+00:00",
    "key": "juramento 1100|140000|61|3",
@@ -2295,6 +2303,14 @@
    "url": "https://www.zonaprop.com.ar/propiedades/clasificado/veclapin-venta-2-ambientes-luminoso-9-piso-en-villa-crespo-60652493.html",
    "zone": "Villa Crespo"
   },
+  "zonaprop:60660947": {
+   "first_seen": "2026-12-02T09:29:43+00:00",
+   "key": "franklin roosevelt 2200|137000|51|2",
+   "place": "franklin roosevelt 2200|50|2",
+   "price": 137000,
+   "url": "https://www.zonaprop.com.ar/propiedades/clasificado/veclapin-venta-depto-2-amb-balcon-corrido-cochera-belgrano-60660947.html",
+   "zone": "Belgrano"
+  },
   "zonaprop:60686926": {
    "first_seen": "2026-11-12T19:16:20+00:00",
    "key": "estado de israel 4600|139000|53|2",
@@ -2470,6 +2486,14 @@
    "price": 137000,
    "url": "https://www.zonaprop.com.ar/propiedades/clasificado/veclapin-venta-2-amb-balcon-c-parrilla-vestidor-2-banos-60843322.html",
    "zone": "Villa Crespo"
+  },
+  "zonaprop:60851982": {
+   "first_seen": "2026-12-02T09:29:43+00:00",
+   "key": "nicaragua 5800|139000|71|2",
+   "place": "nicaragua 5800|70|2",
+   "price": 139000,
+   "url": "https://www.zonaprop.com.ar/propiedades/clasificado/veclapin-2-ambientes-con-balcon-aterrazado-en-palermo-60851982.html",
+   "zone": "Palermo Hollywood"
   }
  },
  "meta": {
