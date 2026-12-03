@@ -235,10 +235,9 @@
   },
   "zonaprop:57416646": {
    "first_seen": "2026-10-10T01:31:10+00:00",
-   "key": null,
-   "price": 129000,
+   "price": 120000,
    "url": "https://www.zonaprop.com.ar/propiedades/clasificado/veclapin-divino-2-amb-en-barrio-norte-con-balcon-y-terraza-57416646.html",
-   "zone": "Barrio Norte"
+   "zone": "Recoleta"
   },
   "zonaprop:57420379": {
    "first_seen": "2026-11-07T18:23:42+00:00",
@@ -1696,9 +1695,9 @@
   },
   "zonaprop:60305544": {
    "first_seen": "2026-10-23T20:47:33+00:00",
-   "key": "blanco encalada 2400|139000|55|3",
+   "key": "blanco encalada 2400|136000|55|3",
    "place": "blanco encalada 2400|55|3",
-   "price": 139000,
+   "price": 136000,
    "url": "https://www.zonaprop.com.ar/propiedades/clasificado/veclapin-venta-3-ambientes-belgrano-60305544.html",
    "zone": "Belgrano"
   },
@@ -2335,6 +2334,14 @@
    "url": "https://www.zonaprop.com.ar/propiedades/clasificado/veclapin-venta-dpto-3-amb-c-dep-balcon-al-frente-chacarita-60698310.html",
    "zone": "Chacarita"
   },
+  "zonaprop:60698918": {
+   "first_seen": "2026-12-03T13:52:37+00:00",
+   "key": "julian alvarez 252|138000|75|3",
+   "place": "julian alvarez 252|75|3",
+   "price": 138000,
+   "url": "https://www.zonaprop.com.ar/propiedades/clasificado/veclapin-oportunidad-3-ambientes-cocina-separada-con-balcon-60698918.html",
+   "zone": "Villa Crespo"
+  },
   "zonaprop:60700361": {
    "first_seen": "2026-11-14T01:15:19+00:00",
    "key": "padilla 600|125000|72|2",
@@ -2353,9 +2360,9 @@
   },
   "zonaprop:60728212": {
    "first_seen": "2026-11-26T20:43:22+00:00",
-   "key": "warnes 430|140000|60|2",
+   "key": "warnes 430|138000|60|2",
    "place": "warnes 430|60|2",
-   "price": 140000,
+   "price": 138000,
    "url": "https://www.zonaprop.com.ar/propiedades/clasificado/veclapin-departamento-en-venta-2-ambientes-balcon-terraza-60728212.html",
    "zone": "Villa Crespo"
   },
@@ -2497,7 +2504,7 @@
   }
  },
  "meta": {
-  "coverage_week": "2026-W47",
+  "coverage_week": "2026-W49",
   "last_run": "2026-10-10T03:03:21+00:00"
  }
 }

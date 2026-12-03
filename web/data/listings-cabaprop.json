@@ -1,5 +1,5 @@
 {
- "last_change": "2026-11-29T19:45:48+00:00",
+ "last_change": "2026-12-03T13:52:37+00:00",
  "listings": [
   {
    "active": true,
@@ -224,7 +224,7 @@
    "zone_unverified": false
   },
   {
-   "active": true,
+   "active": false,
    "address": "Avenida Jorge Newbery 3600",
    "address_unverified": false,
    "air_usd": null,
@@ -244,7 +244,7 @@
    "expensas_ars": 140000,
    "expensas_text": "$ 140.000 expensas",
    "first_seen": "2026-11-07T18:23:42+00:00",
-   "gone_at": null,
+   "gone_at": "2026-12-03T13:52:37+00:00",
    "id": "cabaprop:6a2c1e13ef11909923511ba0",
    "max_offer_usd": null,
    "neto_base_usd": null,
@@ -636,7 +636,7 @@
    "neto_base_usd": -12382,
    "neto_hard_usd": -35377,
    "old_price": 140000,
-   "photo": "https://cabaprop.com.ar/media/propiedades/6ac6ac59e1793443d22ce180/img_01M8KR6Q9ENZK2TN3GPPQJ0FT4",
+   "photo": "https://cabaprop.com.ar/media/propiedades/6ac6ac59e1793443d22ce180/img_01M8W0JC3BYYD0Q9QDDNN6M12R",
    "piso": null,
    "price": 139000,
    "price_drops": 1,
@@ -998,6 +998,61 @@
    "usd_per_m2": 2000,
    "vs_median_n": 51,
    "vs_median_pct": -13,
+   "zone": "Villa Crespo",
+   "zone_unverified": false
+  },
+  {
+   "active": true,
+   "address": "Avenida Corrientes 5100",
+   "address_unverified": false,
+   "air_usd": null,
+   "ambientes": 3,
+   "antiguedad_years": 60,
+   "area": 52.8,
+   "area_covered": 51.0,
+   "area_semi": 0.0,
+   "area_total": 57.0,
+   "blurb": "EXCELENTE DEPARTAMENTO SEMIPISO DE 3 AMBIENTES | LUMINOSO | APTO PROFESIONAL | APTO CRÉDITO | BAJAS EXPENSAS | VILLA CRESPO Avenida Corrientes 5100 con balcón sin cochera 60 años Excelente departamento Semipiso de 3 ambientes, 1 baño completo y 1 toilette. Ubicado en el piso 14 al contrafrente con orientación noreste, totalmente luminoso para los amantes de sol y con vista abierta a toda la ciudad. Cocina independiente con ventana y espacio de guardado, baño completo y 1 toilette, calefacción po",
+   "breakeven_exit_usd_m2": null,
+   "closing_ref_usd": 129735,
+   "cochera": false,
+   "days_seen": 0,
+   "decision": null,
+   "exit_usd_m2": null,
+   "expensas_ars": 200000,
+   "expensas_text": "$ 200.000 expensas",
+   "first_seen": "2026-12-03T13:52:37+00:00",
+   "gone_at": null,
+   "id": "cabaprop:6b101e58fd37fe5f00034fa2",
+   "max_offer_usd": null,
+   "neto_base_usd": null,
+   "neto_hard_usd": null,
+   "old_price": null,
+   "photo": "https://cabaprop.com.ar/media/propiedades/6b101e58fd37fe5f00034fa2/img_01M8VFD2BN7HKG1574G1WVF309",
+   "piso": 14,
+   "price": 135000,
+   "price_drops": 0,
+   "price_history": [
+    {
+     "date": "2026-12-03T13:52:37+00:00",
+     "price": 135000
+    }
+   ],
+   "price_source": "card",
+   "reno_usd_m2": 375,
+   "roi_base": null,
+   "roi_hard": null,
+   "score": -1,
+   "seventy_offer_usd": null,
+   "site": "cabaprop",
+   "tags": [
+    "sobre presupuesto"
+   ],
+   "title": "EXCELENTE DEPARTAMENTO SEMIPISO DE 3 AMBIENTES | LUMINOSO | APTO PROFESIONAL | APTO CRÉDIT",
+   "url": "https://cabaprop.com.ar/propiedad/6b101e58fd37fe5f00034fa2/excelente-departamento-semipiso-de-3-ambientes-luminoso-apto-profesional-apto-credito-bajas-expensas-villa-crespo",
+   "usd_per_m2": 2557,
+   "vs_median_n": 42,
+   "vs_median_pct": 8,
    "zone": "Villa Crespo",
    "zone_unverified": false
   }

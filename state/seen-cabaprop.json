@@ -143,7 +143,17 @@
    "price": 122000,
    "url": "https://cabaprop.com.ar/propiedad/6af682186f344de27e04ddc5/departamento-de-3-ambientes-en-venta-en-villa-crespo",
    "zone": "Villa Crespo"
+  },
+  "cabaprop:6b101e58fd37fe5f00034fa2": {
+   "first_seen": "2026-12-03T13:52:37+00:00",
+   "key": "corrientes 5100|135000|53|3",
+   "place": "corrientes 5100|55|3",
+   "price": 135000,
+   "url": "https://cabaprop.com.ar/propiedad/6b101e58fd37fe5f00034fa2/excelente-departamento-semipiso-de-3-ambientes-luminoso-apto-profesional-apto-credito-bajas-expensas-villa-crespo",
+   "zone": "Villa Crespo"
   }
  },
- "meta": {}
+ "meta": {
+  "last_error_day": "2026-12-03"
+ }
 }
