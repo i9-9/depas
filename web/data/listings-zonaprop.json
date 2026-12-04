@@ -1,5 +1,5 @@
 {
- "last_change": "2026-12-04T09:06:15+00:00",
+ "last_change": "2026-12-04T20:16:19+00:00",
  "listings": [
   {
    "active": true,
@@ -5106,7 +5106,7 @@
    "zone": "Recoleta"
   },
   {
-   "active": true,
+   "active": false,
    "address": "Arévalo 1582",
    "address_unverified": false,
    "air_usd": null,
@@ -5126,7 +5126,7 @@
    "expensas_ars": null,
    "expensas_text": "",
    "first_seen": "2026-10-19T17:41:13+00:00",
-   "gone_at": null,
+   "gone_at": "2026-12-04T20:16:19+00:00",
    "id": "zonaprop:59787908",
    "max_offer_usd": null,
    "neto_base_usd": null,
