@@ -1,5 +1,5 @@
 {
- "last_change": "2026-12-03T13:52:37+00:00",
+ "last_change": "2026-12-04T09:06:15+00:00",
  "listings": [
   {
    "active": true,
@@ -2411,7 +2411,7 @@
    "zone": "Barrio Norte"
   },
   {
-   "active": false,
+   "active": true,
    "address": "Fitz Roy al 2400 8 Fte Balcon Super Luminoso",
    "address_unverified": false,
    "air_usd": 0,
@@ -2425,13 +2425,13 @@
    "breakeven_exit_usd_m2": null,
    "closing_ref_usd": 124930,
    "cochera": null,
-   "days_seen": 43,
+   "days_seen": 55,
    "decision": null,
    "exit_usd_m2": 2750,
    "expensas_ars": 152500,
    "expensas_text": "$ 152.500 Expensas",
    "first_seen": "2026-10-10T14:42:59+00:00",
-   "gone_at": "2026-12-02T09:29:43+00:00",
+   "gone_at": null,
    "id": "zonaprop:58803540",
    "max_offer_usd": null,
    "neto_base_usd": null,
@@ -2711,7 +2711,7 @@
    "area_covered": null,
    "area_semi": null,
    "area_total": 53.0,
-   "blurb": "USD 140.000\n53 m² tot.\n2 amb.\n1 dorm.\n1 baño\nAvenida Raúl Scalabrini Ortiz 326\nVilla Crespo, Capital Federal\nEspectacular 2 ambientes al frente en una de las mejores zonas de la ciudad. Baño completo, toilette, pisos porcelanato. Balcón corrido al frente con vista abierta. Parrilla en azotea\nSuper destacado\nWhatsApp\nContactar",
+   "blurb": "USD 140.000\n53 m² tot.\n2 amb.\n1 dorm.\n1 baño\nAvenida Raúl Scalabrini Ortiz 326\nVilla Crespo, Capital Federal\nEspectacular 2 ambientes al frente en una de las mejores zonas de la ciudad. Baño completo, toilette, pisos porcelanato. Balcón corrido al frente con vista abierta. Parrilla en azotea\nDestacado\nWhatsApp\nContactar",
    "breakeven_exit_usd_m2": null,
    "closing_ref_usd": 134540,
    "cochera": null,
@@ -5106,7 +5106,7 @@
    "zone": "Recoleta"
   },
   {
-   "active": false,
+   "active": true,
    "address": "Arévalo 1582",
    "address_unverified": false,
    "air_usd": null,
@@ -5120,13 +5120,13 @@
    "breakeven_exit_usd_m2": null,
    "closing_ref_usd": 126852,
    "cochera": null,
-   "days_seen": 42,
+   "days_seen": 46,
    "decision": null,
    "exit_usd_m2": null,
    "expensas_ars": null,
    "expensas_text": "",
    "first_seen": "2026-10-19T17:41:13+00:00",
-   "gone_at": "2026-12-02T09:29:43+00:00",
+   "gone_at": null,
    "id": "zonaprop:59787908",
    "max_offer_usd": null,
    "neto_base_usd": null,
@@ -5146,13 +5146,12 @@
    "reno_usd_m2": 375,
    "roi_base": null,
    "roi_hard": null,
-   "score": 1,
+   "score": -1,
    "seventy_offer_usd": null,
    "site": "zonaprop",
    "tags": [
     "m² sin verificar",
-    "sobre presupuesto",
-    "metro muy barato"
+    "sobre presupuesto"
    ],
    "title": "Depto de 3 Ambientes. 1° por escalera. Al frente con Balcón Corrido. Sin expensas. Buen es",
    "url": "https://www.zonaprop.com.ar/propiedades/clasificado/veclapin-depto-3-amb-en-1-por-escalera-al-frente-bcon-59787908.html",
@@ -6340,7 +6339,7 @@
    "zone_unverified": false
   },
   {
-   "active": true,
+   "active": false,
    "address": "Mcal. Antonio José de Sucre 1500",
    "address_unverified": false,
    "air_usd": 28375,
@@ -6360,7 +6359,7 @@
    "expensas_ars": 300000,
    "expensas_text": "$ 300.000 Expensas",
    "first_seen": "2026-11-19T02:23:44+00:00",
-   "gone_at": null,
+   "gone_at": "2026-12-04T09:06:15+00:00",
    "id": "zonaprop:60008679",
    "max_offer_usd": 126779,
    "neto_base_usd": 10956,
@@ -7321,7 +7320,7 @@
    "zone": ""
   },
   {
-   "active": true,
+   "active": false,
    "address": "Uriburu  al 1200",
    "address_unverified": false,
    "air_usd": -5500,
@@ -7341,7 +7340,7 @@
    "expensas_ars": 207000,
    "expensas_text": "$ 207.000 Expensas",
    "first_seen": "2026-10-10T01:45:22+00:00",
-   "gone_at": null,
+   "gone_at": "2026-12-04T09:06:15+00:00",
    "id": "zonaprop:60118859",
    "max_offer_usd": 92007,
    "neto_base_usd": -19906,
@@ -9602,7 +9601,7 @@
    "zone_unverified": false
   },
   {
-   "active": true,
+   "active": false,
    "address": "Av. Estado de Israel 4500, Villa Crespo",
    "address_unverified": false,
    "air_usd": null,
@@ -9622,7 +9621,7 @@
    "expensas_ars": 85000,
    "expensas_text": "$ 85.000 Expensas",
    "first_seen": "2026-11-07T18:23:42+00:00",
-   "gone_at": null,
+   "gone_at": "2026-12-04T09:06:15+00:00",
    "id": "zonaprop:60302656",
    "max_offer_usd": null,
    "neto_base_usd": null,
@@ -12907,7 +12906,7 @@
    "zone_unverified": false
   },
   {
-   "active": true,
+   "active": false,
    "address": "Ramon Freire 2000",
    "address_unverified": false,
    "air_usd": 47550,
@@ -12927,7 +12926,7 @@
    "expensas_ars": 369000,
    "expensas_text": "$ 369.000 Expensas",
    "first_seen": "2026-11-07T18:23:42+00:00",
-   "gone_at": null,
+   "gone_at": "2026-12-04T09:06:15+00:00",
    "id": "zonaprop:60559038",
    "max_offer_usd": 142748,
    "neto_base_usd": 28572,
@@ -14258,7 +14257,7 @@
    "neto_base_usd": null,
    "neto_hard_usd": null,
    "old_price": 140000,
-   "photo": "https://imgar.zonapropcdn.com/avisos/1/00/60/72/82/12/720x532/2092913013.jpg",
+   "photo": "https://imgar.zonapropcdn.com/avisos/1/00/60/72/82/12/720x532/2092913051.jpg",
    "piso": null,
    "price": 138000,
    "price_drops": 1,
@@ -14361,7 +14360,7 @@
    "area_covered": null,
    "area_semi": null,
    "area_total": 68.0,
-   "blurb": "USD 135.000\n26%\n$ 160.000 Expensas\n68 m² tot.\n3 amb.\n1 dorm.\n1 baño\nGuevara al 200\nChacarita, Capital Federal\nBajo de precio!! se vende con renta hasta julio 2027. venta duplex 2 ambientes + escritorio. 69 m² con excelente luminosidad y dos balconesUbicado en una zona estratégica, a solo dos cuadras de Av. Corrientes y a una de Av. Dorrego, este dúplex de 69 m² totales se destaca por su distribución funcional, sus ambientes luminosos y la comodidad de contar con espacios diferenciados en dos pla",
+   "blurb": "USD 135.000\n$ 160.000 Expensas\n68 m² tot.\n3 amb.\n1 dorm.\n1 baño\nGuevara al 200\nChacarita, Capital Federal\nBajo de precio!! se vende con renta hasta julio 2027. venta duplex 2 ambientes + escritorio. 69 m² con excelente luminosidad y dos balconesUbicado en una zona estratégica, a solo dos cuadras de Av. Corrientes y a una de Av. Dorrego, este dúplex de 69 m² totales se destaca por su distribución funcional, sus ambientes luminosos y la comodidad de contar con espacios diferenciados en dos plantas",
    "breakeven_exit_usd_m2": null,
    "closing_ref_usd": 129735,
    "cochera": true,
@@ -14465,7 +14464,7 @@
    "zone_unverified": false
   },
   {
-   "active": true,
+   "active": false,
    "address": "Avenida Estado de Israel 4600",
    "address_unverified": false,
    "air_usd": null,
@@ -14485,7 +14484,7 @@
    "expensas_ars": 200000,
    "expensas_text": "$ 200.000 Expensas",
    "first_seen": "2026-11-23T01:23:11+00:00",
-   "gone_at": null,
+   "gone_at": "2026-12-04T09:06:15+00:00",
    "id": "zonaprop:60774341",
    "max_offer_usd": null,
    "neto_base_usd": null,
