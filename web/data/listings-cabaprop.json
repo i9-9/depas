@@ -1,5 +1,5 @@
 {
- "last_change": "2026-12-04T09:06:15+00:00",
+ "last_change": "2026-12-05T03:09:45+00:00",
  "listings": [
   {
    "active": true,
@@ -224,7 +224,7 @@
    "zone_unverified": false
   },
   {
-   "active": true,
+   "active": false,
    "address": "Avenida Jorge Newbery 3600",
    "address_unverified": false,
    "air_usd": null,
@@ -244,7 +244,7 @@
    "expensas_ars": 140000,
    "expensas_text": "$ 140.000 expensas",
    "first_seen": "2026-11-07T18:23:42+00:00",
-   "gone_at": null,
+   "gone_at": "2026-12-05T03:09:45+00:00",
    "id": "cabaprop:6a2c1e13ef11909923511ba0",
    "max_offer_usd": null,
    "neto_base_usd": null,
