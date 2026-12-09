@@ -1,5 +1,5 @@
 {
- "last_change": "2026-12-04T09:06:15+00:00",
+ "last_change": "2026-12-09T08:11:56+00:00",
  "listings": [
   {
    "active": true,
@@ -106,41 +106,6 @@
    ],
    "title": "Amenábar 500, Piso 4, Colegiales",
    "url": "https://www.argenprop.com/departamento-en-venta-en-colegiales-3-ambientes--20629940",
-   "zone": "Colegiales"
-  },
-  {
-   "active": true,
-   "address": "Palpa 2900",
-   "ambientes": 3,
-   "antiguedad_years": null,
-   "area": 57.0,
-   "area_covered": null,
-   "area_total": 57.0,
-   "blurb": "USD 108.000\n$ 150.000 Expensas\n57 m² tot.\n3 amb.\n2 dorm.\n1 baño\nPalpa 2900\nColegiales, Capital Federal\nExcelente departamento en la mejor zona de colegiales!! Super amplio, con muy buena distribucion. posee cocina independiente de 2, 60X2, lavadero indpendiente amplio, balcon al contrafrente. todo super luminoso!! Para coordinar visitas O por info comunicarse al 4553. 1700 O 1Ver datos\nDestacado\nWhatsApp\nContactar",
-   "expensas_ars": 150000,
-   "expensas_text": "$ 150.000 Expensas",
-   "first_price": 110000,
-   "first_seen": "2026-11-03T19:38:31+00:00",
-   "gone_at": null,
-   "id": "zonaprop:57771521",
-   "lat": null,
-   "lng": null,
-   "photo": "https://imgar.zonapropcdn.com/avisos/1/00/57/77/15/21/720x532/2016735920.jpg",
-   "piso": null,
-   "price": 108000,
-   "price_history": [
-    {
-     "at": "2026-12-04T09:06:15+00:00",
-     "from": 110000,
-     "to": 108000
-    }
-   ],
-   "site": "zonaprop",
-   "tags": [
-    "m² sin verificar"
-   ],
-   "title": "Excelente departamento en la mejor zona de colegiales!! Super amplio, con muy buena distri",
-   "url": "https://www.zonaprop.com.ar/propiedades/clasificado/veclapin-palpa-2900-depto.-3-amb-en-lo-mejor-de-colegiales-57771521.html",
    "zone": "Colegiales"
   },
   {
@@ -281,6 +246,41 @@
    ],
    "title": "Si estás buscando un departamento con mucho potencial en una de las mejores zonas de Coleg",
    "url": "https://www.zonaprop.com.ar/propiedades/clasificado/veclapin-departamento-3-ambientes-57-53-m-sup2--al-frente-con-60770105.html",
+   "zone": "Colegiales"
+  },
+  {
+   "active": false,
+   "address": "Palpa 2900",
+   "ambientes": 3,
+   "antiguedad_years": null,
+   "area": 57.0,
+   "area_covered": null,
+   "area_total": 57.0,
+   "blurb": "USD 108.000\n$ 150.000 Expensas\n57 m² tot.\n3 amb.\n2 dorm.\n1 baño\nPalpa 2900\nColegiales, Capital Federal\nExcelente departamento en la mejor zona de colegiales!! Super amplio, con muy buena distribucion. posee cocina independiente de 2, 60X2, lavadero indpendiente amplio, balcon al contrafrente. todo super luminoso!! Para coordinar visitas O por info comunicarse al 4553. 1700 O 1Ver datos\nDestacado\nWhatsApp\nContactar",
+   "expensas_ars": 150000,
+   "expensas_text": "$ 150.000 Expensas",
+   "first_price": 110000,
+   "first_seen": "2026-11-03T19:38:31+00:00",
+   "gone_at": "2026-12-09T08:11:56+00:00",
+   "id": "zonaprop:57771521",
+   "lat": null,
+   "lng": null,
+   "photo": "https://imgar.zonapropcdn.com/avisos/1/00/57/77/15/21/720x532/2016735920.jpg",
+   "piso": null,
+   "price": 108000,
+   "price_history": [
+    {
+     "at": "2026-12-04T09:06:15+00:00",
+     "from": 110000,
+     "to": 108000
+    }
+   ],
+   "site": "zonaprop",
+   "tags": [
+    "m² sin verificar"
+   ],
+   "title": "Excelente departamento en la mejor zona de colegiales!! Super amplio, con muy buena distri",
+   "url": "https://www.zonaprop.com.ar/propiedades/clasificado/veclapin-palpa-2900-depto.-3-amb-en-lo-mejor-de-colegiales-57771521.html",
    "zone": "Colegiales"
   },
   {

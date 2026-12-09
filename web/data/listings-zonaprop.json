@@ -1,5 +1,5 @@
 {
- "last_change": "2026-12-04T20:16:19+00:00",
+ "last_change": "2026-12-09T08:11:56+00:00",
  "listings": [
   {
    "active": true,
@@ -4159,12 +4159,11 @@
    "reno_usd_m2": 375,
    "roi_base": null,
    "roi_hard": null,
-   "score": 1,
+   "score": 0,
    "seventy_offer_usd": null,
    "site": "zonaprop",
    "tags": [
-    "m² sin verificar",
-    "metro barato"
+    "m² sin verificar"
    ],
    "title": "3 ambientes al contrafrente en excelente ubicación residencial Y A 2 cuadras de avda. Fede",
    "url": "https://www.zonaprop.com.ar/propiedades/clasificado/veclapin-palpa-2987-colegiales-3-amb.-al-cfte.-c-vista-59615902.html",
@@ -4483,11 +4482,11 @@
    "area_covered": null,
    "area_semi": null,
    "area_total": 61.0,
-   "blurb": "USD 140.000\n61 m² tot.\n3 amb.\n2 dorm.\n1 baño\nOlleros al 3200\nColegiales, Capital Federal\nDepartamento de 3 ambientes al frente con balcón corrido! Buen estado generalCocina office independiente con amoblamiento completo bajo mesada y alacenasBaño completo c/bañeraDos amplios dormitorios, placares con interiores completos. Baulera individual. Apto crédito! En cumplimiento a la ley 5115, se informa que el inmueble es accesible para personas con discapacidades físicas. cucicba Mat. N° 27/67\nWhatsAp",
+   "blurb": "USD 130.000\n7%\n61 m² tot.\n3 amb.\n2 dorm.\n1 baño\nOlleros al 3200\nColegiales, Capital Federal\nDepartamento de 3 ambientes al frente con balcón corrido! Buen estado generalCocina office independiente con amoblamiento completo bajo mesada y alacenasBaño completo c/bañeraDos amplios dormitorios, placares con interiores completos. Baulera individual. Apto crédito! En cumplimiento a la ley 5115, se informa que el inmueble es accesible para personas con discapacidades físicas. cucicba Mat. N° 27/67\nWhat",
    "breakeven_exit_usd_m2": null,
-   "closing_ref_usd": 134540,
+   "closing_ref_usd": 124930,
    "cochera": null,
-   "days_seen": 0,
+   "days_seen": 32,
    "decision": null,
    "exit_usd_m2": null,
    "expensas_ars": null,
@@ -4498,22 +4497,26 @@
    "max_offer_usd": null,
    "neto_base_usd": null,
    "neto_hard_usd": null,
-   "old_price": null,
+   "old_price": 140000,
    "photo": "https://imgar.zonapropcdn.com/avisos/1/00/59/66/65/73/720x532/2066808839.jpg",
    "piso": null,
-   "price": 140000,
-   "price_drops": 0,
+   "price": 130000,
+   "price_drops": 1,
    "price_history": [
     {
      "date": "2026-11-07T18:23:42+00:00",
      "price": 140000
+    },
+    {
+     "date": "2026-12-09T08:11:56+00:00",
+     "price": 130000
     }
    ],
    "price_source": "card",
    "reno_usd_m2": 375,
    "roi_base": null,
    "roi_hard": null,
-   "score": -2,
+   "score": -1,
    "seventy_offer_usd": null,
    "site": "zonaprop",
    "tags": [
@@ -4522,9 +4525,9 @@
    ],
    "title": "Departamento de 3 ambientes al frente con balcón corrido! Buen estado generalCocina office",
    "url": "https://www.zonaprop.com.ar/propiedades/clasificado/veclapin-departamento-3-amb-al-frente-c-balcon-corrido-apto-59666573.html",
-   "usd_per_m2": 2295,
-   "vs_median_n": 8,
-   "vs_median_pct": 4,
+   "usd_per_m2": 2131,
+   "vs_median_n": 10,
+   "vs_median_pct": -3,
    "zone": "Colegiales",
    "zone_unverified": false
   },
@@ -5106,7 +5109,7 @@
    "zone": "Recoleta"
   },
   {
-   "active": false,
+   "active": true,
    "address": "Arévalo 1582",
    "address_unverified": false,
    "air_usd": null,
@@ -5120,13 +5123,13 @@
    "breakeven_exit_usd_m2": null,
    "closing_ref_usd": 126852,
    "cochera": null,
-   "days_seen": 46,
+   "days_seen": 51,
    "decision": null,
    "exit_usd_m2": null,
    "expensas_ars": null,
    "expensas_text": "",
    "first_seen": "2026-10-19T17:41:13+00:00",
-   "gone_at": "2026-12-04T20:16:19+00:00",
+   "gone_at": null,
    "id": "zonaprop:59787908",
    "max_offer_usd": null,
    "neto_base_usd": null,
@@ -10168,7 +10171,7 @@
    "zone_unverified": false
   },
   {
-   "active": true,
+   "active": false,
    "address": "cramer 780",
    "address_unverified": false,
    "air_usd": null,
@@ -10188,7 +10191,7 @@
    "expensas_ars": null,
    "expensas_text": "",
    "first_seen": "2026-11-20T19:39:27+00:00",
-   "gone_at": null,
+   "gone_at": "2026-12-09T08:11:56+00:00",
    "id": "zonaprop:60342033",
    "max_offer_usd": null,
    "neto_base_usd": null,
@@ -10710,7 +10713,7 @@
    "zone": "Recoleta"
   },
   {
-   "active": true,
+   "active": false,
    "address": "Zapiola al 2200",
    "address_unverified": false,
    "air_usd": 29300,
@@ -10730,7 +10733,7 @@
    "expensas_ars": 279000,
    "expensas_text": "$ 279.000 Expensas",
    "first_seen": "2026-10-23T20:47:33+00:00",
-   "gone_at": null,
+   "gone_at": "2026-12-09T08:11:56+00:00",
    "id": "zonaprop:60360746",
    "max_offer_usd": 119889,
    "neto_base_usd": 12973,
@@ -12009,7 +12012,7 @@
    "area_covered": null,
    "area_semi": null,
    "area_total": 74.0,
-   "blurb": "USD 130.000\n$ 190.005 Expensas\n74 m² tot.\n3 amb.\n2 dorm.\n1 baño\nHidalgo 1700\nVilla Crespo, Capital Federal\n3 ambientes al frente con hermosa vista abierta. living amplio dando a balcón con cerramiento con vista abierta. cómoda cocina dando al espacio de aire y luz muy luminoso. dormitorio principal dando a balcón cubierto al frente. 2do dormitorio dando a espacio de aire y luz. baño principal completo con bañera. las medidas son aproximadas. las expensas pueden sufrir variaciones. la Empresa no ",
+   "blurb": "USD 130.000\n$ 190.005 Expensas\n74 m² tot.\n3 amb.\n2 dorm.\n1 baño\nHidalgo 1700\nVilla Crespo, Capital Federal\n3 ambientes al frente con hermosa vista abierta. living amplio dando a balcón con cerramiento con vista abierta. cómoda cocina dando al espacio de aire y luz muy luminoso. dormitorio principal dando a balcón cubierto al frente. 2do dormitorio dando a espacio de aire y luz. baño principal completo con bañera. Superficies según título. cubierta: 58. 28 m2. descubierta (balcón original): 15. 7",
    "breakeven_exit_usd_m2": null,
    "closing_ref_usd": 124930,
    "cochera": null,
@@ -13652,7 +13655,7 @@
    "zone_unverified": false
   },
   {
-   "active": true,
+   "active": false,
    "address": "Moldes 2400",
    "address_unverified": false,
    "air_usd": 52425,
@@ -13672,7 +13675,7 @@
    "expensas_ars": 250000,
    "expensas_text": "$ 250.000 Expensas",
    "first_seen": "2026-11-07T00:26:28+00:00",
-   "gone_at": null,
+   "gone_at": "2026-12-09T08:11:56+00:00",
    "id": "zonaprop:60650902",
    "max_offer_usd": 131719,
    "neto_base_usd": 35761,
@@ -13771,7 +13774,7 @@
    "zone_unverified": false
   },
   {
-   "active": true,
+   "active": false,
    "address": "Vera 900",
    "address_unverified": false,
    "air_usd": null,
@@ -13791,7 +13794,7 @@
    "expensas_ars": null,
    "expensas_text": "",
    "first_seen": "2026-11-07T18:23:42+00:00",
-   "gone_at": null,
+   "gone_at": "2026-12-09T08:11:56+00:00",
    "id": "zonaprop:60652493",
    "max_offer_usd": null,
    "neto_base_usd": null,
@@ -14127,7 +14130,7 @@
    "area_covered": null,
    "area_semi": null,
    "area_total": 72.0,
-   "blurb": "USD 125.000\n$ 316.000 Expensas\n72 m² tot.\n2 amb.\n1 dorm.\n1 baño\n1 coch.\nPadilla 600\nVilla Crespo, Capital Federal\nDos ambientes al frente con balcón terraza y cochera, a 5 cuadras de Parque Centenario. Un balcón terraza para vivir al aire libre, en pleno Villa Crespo. Imaginate el finde: mate al sol de la tarde, plantas, una mesa para los amigos y el atardecer de frente. Este 2 ambientes al frente con orientación oeste tiene lo que casi nadie ofrece en la ciudad: un espacio exterior propio, de e",
+   "blurb": "USD 125.000\n$ 316.000 Expensas\n72 m² tot.\n2 amb.\n1 dorm.\n1 baño\n1 coch.\nPadilla 600\nVilla Crespo, Capital Federal\nReservado A los 20 días de publicacion!! Si necesitás vender tu propiedad, contactanos hoy mismo por ws!! Dos ambientes al frente con balcón terraza y cochera, a 5 cuadras de Parque Centenario. Un balcón terraza para vivir al aire libre, en pleno Villa Crespo. Imaginate el finde: mate al sol de la tarde, plantas, una mesa para los amigos y el atardecer de frente. Este 2 ambientes al ",
    "breakeven_exit_usd_m2": null,
    "closing_ref_usd": 120125,
    "cochera": true,
@@ -14166,7 +14169,7 @@
     "metro muy barato",
     "expensas altas"
    ],
-   "title": "Dos ambientes al frente con balcón terraza y cochera, a 5 cuadras de Parque Centenario. Un",
+   "title": "Reservado A los 20 días de publicacion!! Si necesitás vender tu propiedad, contactanos hoy",
    "url": "https://www.zonaprop.com.ar/propiedades/clasificado/veclapin-dos-ambientes-al-frente-con-balcon-terraza-y-cochera-60700361.html",
    "usd_per_m2": 1736,
    "vs_median_n": 58,
@@ -14350,7 +14353,7 @@
    "zone_unverified": false
   },
   {
-   "active": true,
+   "active": false,
    "address": "Guevara al 200",
    "address_unverified": false,
    "air_usd": null,
@@ -14370,7 +14373,7 @@
    "expensas_ars": 160000,
    "expensas_text": "$ 160.000 Expensas",
    "first_seen": "2026-11-26T20:43:22+00:00",
-   "gone_at": null,
+   "gone_at": "2026-12-09T08:11:56+00:00",
    "id": "zonaprop:60741329",
    "max_offer_usd": null,
    "neto_base_usd": null,
@@ -15265,6 +15268,61 @@
    "vs_median_n": 9,
    "vs_median_pct": -18,
    "zone": "Palermo Hollywood",
+   "zone_unverified": false
+  },
+  {
+   "active": true,
+   "address": "PALPA 3296. Entre Enrique martinez y Conde",
+   "address_unverified": false,
+   "air_usd": null,
+   "ambientes": 2,
+   "antiguedad_years": null,
+   "area": 54.0,
+   "area_covered": null,
+   "area_semi": null,
+   "area_total": 54.0,
+   "blurb": "USD 120.000\n$ 200.000 Expensas\n54 m² tot.\n2 amb.\n1 dorm.\n1 baño\nPALPA 3296. Entre Enrique martinez y Conde\nColegiales, Capital Federal\nVenta Dúplex 2 ambientes con balcon terraza y vista abierta. piso alto, vista abierta, balcon terraza. El departamento tiene dos plantas unidas por una escalera caracol. Living comedor: amplio, con salida al blacon terraza a través de un ventanal corredizo. Cocina: separada, con mesada de granito, alacenas y bajo mesada. Cuenta con cocina y termotanque electrico.",
+   "breakeven_exit_usd_m2": null,
+   "closing_ref_usd": 115320,
+   "cochera": null,
+   "days_seen": 0,
+   "decision": null,
+   "exit_usd_m2": null,
+   "expensas_ars": 200000,
+   "expensas_text": "$ 200.000 Expensas",
+   "first_seen": "2026-12-09T08:11:56+00:00",
+   "gone_at": null,
+   "id": "zonaprop:60884300",
+   "max_offer_usd": null,
+   "neto_base_usd": null,
+   "neto_hard_usd": null,
+   "old_price": null,
+   "photo": "https://imgar.zonapropcdn.com/avisos/1/00/60/88/43/00/720x532/2096806960.jpg",
+   "piso": null,
+   "price": 120000,
+   "price_drops": 0,
+   "price_history": [
+    {
+     "date": "2026-12-09T08:11:56+00:00",
+     "price": 120000
+    }
+   ],
+   "price_source": "card",
+   "reno_usd_m2": 375,
+   "roi_base": null,
+   "roi_hard": null,
+   "score": 0,
+   "seventy_offer_usd": null,
+   "site": "zonaprop",
+   "tags": [
+    "m² sin verificar"
+   ],
+   "title": "Venta Dúplex 2 ambientes con balcon terraza y vista abierta. piso alto, vista abierta, bal",
+   "url": "https://www.zonaprop.com.ar/propiedades/clasificado/veclapin-balcon-terraza-vista-abierta-duplex-2-ambientes-60884300.html",
+   "usd_per_m2": 2222,
+   "vs_median_n": 11,
+   "vs_median_pct": 0,
+   "zone": "Colegiales",
    "zone_unverified": false
   }
  ]

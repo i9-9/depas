@@ -812,9 +812,9 @@
   },
   "zonaprop:59666573": {
    "first_seen": "2026-11-07T18:23:42+00:00",
-   "key": "olleros 3200|140000|61|3",
+   "key": "olleros 3200|130000|61|3",
    "place": "olleros 3200|60|3",
-   "price": 140000,
+   "price": 130000,
    "url": "https://www.zonaprop.com.ar/propiedades/clasificado/veclapin-departamento-3-amb-al-frente-c-balcon-corrido-apto-59666573.html",
    "zone": "Colegiales"
   },
@@ -2501,6 +2501,14 @@
    "price": 139000,
    "url": "https://www.zonaprop.com.ar/propiedades/clasificado/veclapin-2-ambientes-con-balcon-aterrazado-en-palermo-60851982.html",
    "zone": "Palermo Hollywood"
+  },
+  "zonaprop:60884300": {
+   "first_seen": "2026-12-09T08:11:56+00:00",
+   "key": "palpa 3296|120000|54|2",
+   "place": "palpa 3296|55|2",
+   "price": 120000,
+   "url": "https://www.zonaprop.com.ar/propiedades/clasificado/veclapin-balcon-terraza-vista-abierta-duplex-2-ambientes-60884300.html",
+   "zone": "Colegiales"
   }
  },
  "meta": {

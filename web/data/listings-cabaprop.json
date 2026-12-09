@@ -1,5 +1,5 @@
 {
- "last_change": "2026-12-06T02:24:42+00:00",
+ "last_change": "2026-12-09T08:11:56+00:00",
  "listings": [
   {
    "active": true,
@@ -224,7 +224,7 @@
    "zone_unverified": false
   },
   {
-   "active": false,
+   "active": true,
    "address": "Avenida Jorge Newbery 3600",
    "address_unverified": false,
    "air_usd": null,
@@ -238,13 +238,13 @@
    "breakeven_exit_usd_m2": null,
    "closing_ref_usd": 126852,
    "cochera": false,
-   "days_seen": 27,
+   "days_seen": 32,
    "decision": null,
    "exit_usd_m2": null,
    "expensas_ars": 140000,
    "expensas_text": "$ 140.000 expensas",
    "first_seen": "2026-11-07T18:23:42+00:00",
-   "gone_at": "2026-12-05T03:09:45+00:00",
+   "gone_at": null,
    "id": "cabaprop:6a2c1e13ef11909923511ba0",
    "max_offer_usd": null,
    "neto_base_usd": null,
@@ -273,7 +273,7 @@
    "title": "Excelente departamento de 3 amb con balcón al frente. Vista abierta!",
    "url": "https://cabaprop.com.ar/propiedad/6a2c1e13ef11909923511ba0/excelente-departamento-de-3-amb-con-balcon-al-frente-vista-abierta",
    "usd_per_m2": 2563,
-   "vs_median_n": 14,
+   "vs_median_n": 15,
    "vs_median_pct": 19,
    "zone": "Chacarita",
    "zone_unverified": false
@@ -636,7 +636,7 @@
    "neto_base_usd": -12382,
    "neto_hard_usd": -35377,
    "old_price": 140000,
-   "photo": "https://cabaprop.com.ar/media/propiedades/6ac6ac59e1793443d22ce180/img_01M948XS2Q1N6HMWSEPPMVEMFK",
+   "photo": "https://cabaprop.com.ar/media/propiedades/6ac6ac59e1793443d22ce180/img_01M9CDVD13SW8V51WB32PXF3EA",
    "piso": null,
    "price": 139000,
    "price_drops": 1,
@@ -1028,7 +1028,7 @@
    "neto_base_usd": null,
    "neto_hard_usd": null,
    "old_price": null,
-   "photo": "https://cabaprop.com.ar/media/propiedades/6b101e58fd37fe5f00034fa2/img_01M93QRA4Q988AXPG2X9VS95K7",
+   "photo": "https://cabaprop.com.ar/media/propiedades/6b101e58fd37fe5f00034fa2/img_01M9C03S6PZGG2Q12GH9GJXTJP",
    "piso": 14,
    "price": 135000,
    "price_drops": 0,
@@ -1054,6 +1054,61 @@
    "vs_median_n": 42,
    "vs_median_pct": 8,
    "zone": "Villa Crespo",
+   "zone_unverified": false
+  },
+  {
+   "active": true,
+   "address": "Olleros 3207",
+   "address_unverified": false,
+   "air_usd": null,
+   "ambientes": 3,
+   "antiguedad_years": 35,
+   "area": 56.1,
+   "area_covered": 54.0,
+   "area_semi": 0.0,
+   "area_total": 61.0,
+   "blurb": "Departamento 3 Amb - Al Frente C/balcon Corrido - Apto Profesional!!! Olleros 3207 con balcón sin cochera 35 años Departamento de 3 ambientes al frente con balcón corrido!!! Buen estado general Cocina office independiente con amoblamiento completo bajo mesada y alacenas Baño completo c/bañera Dos amplios dormitorios, placares con interiores completos. Baulera individual. Apto crédito!!! En cumplimiento a la ley 5115, se informa que el inmueble es accesible para personas con discapacidades física",
+   "breakeven_exit_usd_m2": null,
+   "closing_ref_usd": 124930,
+   "cochera": false,
+   "days_seen": 0,
+   "decision": null,
+   "exit_usd_m2": null,
+   "expensas_ars": null,
+   "expensas_text": "",
+   "first_seen": "2026-12-09T08:11:56+00:00",
+   "gone_at": null,
+   "id": "cabaprop:6b18c5f6fd729b866b02252d",
+   "max_offer_usd": null,
+   "neto_base_usd": null,
+   "neto_hard_usd": null,
+   "old_price": null,
+   "photo": "https://http2.mlstatic.com/D_776427-MLA123207608821_122026-O.webp",
+   "piso": null,
+   "price": 130000,
+   "price_drops": 0,
+   "price_history": [
+    {
+     "date": "2026-12-09T08:11:56+00:00",
+     "price": 130000
+    }
+   ],
+   "price_source": "card",
+   "reno_usd_m2": 375,
+   "roi_base": null,
+   "roi_hard": null,
+   "score": -1,
+   "seventy_offer_usd": null,
+   "site": "cabaprop",
+   "tags": [
+    "sobre presupuesto"
+   ],
+   "title": "Departamento 3 Amb - Al Frente C/balcon Corrido - Apto Profesional!!!",
+   "url": "https://cabaprop.com.ar/propiedad/6b18c5f6fd729b866b02252d/departamento-3-amb-al-frente-c-balcon-corrido-apto-profesional",
+   "usd_per_m2": 2317,
+   "vs_median_n": 10,
+   "vs_median_pct": 6,
+   "zone": "Colegiales",
    "zone_unverified": false
   }
  ]
