@@ -682,9 +682,9 @@
   },
   "zonaprop:59547223": {
    "first_seen": "2026-11-04T18:58:48+00:00",
-   "key": "echeverria 900|139000|50|3",
+   "key": "echeverria 900|129000|50|3",
    "place": "echeverria 900|50|3",
-   "price": 139000,
+   "price": 129000,
    "url": "https://www.zonaprop.com.ar/propiedades/clasificado/veclapin-venta-departamento-3-ambientes-belgrano-59547223.html",
    "zone": "Belgrano"
   },
@@ -2309,6 +2309,14 @@
    "price": 137000,
    "url": "https://www.zonaprop.com.ar/propiedades/clasificado/veclapin-venta-depto-2-amb-balcon-corrido-cochera-belgrano-60660947.html",
    "zone": "Belgrano"
+  },
+  "zonaprop:60686697": {
+   "first_seen": "2026-12-10T02:00:29+00:00",
+   "key": "charlone 987|127000|57|3",
+   "place": "charlone 987|55|3",
+   "price": 127000,
+   "url": "https://www.zonaprop.com.ar/propiedades/clasificado/veclapin-espacioso-3-amb-con-balcon-al-frente-colegiales-60686697.html",
+   "zone": "Chacarita"
   },
   "zonaprop:60686926": {
    "first_seen": "2026-11-12T19:16:20+00:00",
