@@ -1,5 +1,5 @@
 {
- "last_change": "2026-12-10T02:00:29+00:00",
+ "last_change": "2026-12-11T05:06:30+00:00",
  "listings": {
   "cabaprop:67081334a028f98394752776": {
    "first_seen": "2026-11-22T19:03:21+00:00"
@@ -169,8 +169,14 @@
   "cabaprop:6b18c6dab23b12edf006b9be": {
    "first_seen": "2026-12-09T08:11:56+00:00"
   },
+  "cabaprop:6b18c7aab23b12edf006bae1": {
+   "first_seen": "2026-12-11T05:06:30+00:00"
+  },
   "cabaprop:6b18c8e02fe2765af60b5aa7": {
    "first_seen": "2026-12-09T08:11:56+00:00"
+  },
+  "cabaprop:6b1b6bbbc8cdb2831b0d4cda": {
+   "first_seen": "2026-12-11T05:06:30+00:00"
   },
   "zonaprop:44188047": {
    "first_seen": "2026-11-17T17:41:59+00:00"

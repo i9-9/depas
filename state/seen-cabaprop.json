@@ -161,5 +161,7 @@
    "zone": "Colegiales"
   }
  },
- "meta": {}
+ "meta": {
+  "last_error_day": "2026-12-11"
+ }
 }
