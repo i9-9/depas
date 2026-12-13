@@ -733,8 +733,8 @@
   },
   "zonaprop:59584479": {
    "first_seen": "2026-10-23T20:47:33+00:00",
-   "key": "olazabal 1600|120000|58|3",
-   "place": "olazabal 1600|60|3",
+   "key": "olazabal 1600|120000|56|3",
+   "place": "olazabal 1600|55|3",
    "price": 120000,
    "url": "https://www.zonaprop.com.ar/propiedades/clasificado/veclapin-departamento-en-venta-belgrano-59584479.html",
    "zone": "Belgrano"
@@ -824,6 +824,14 @@
    "place": "scalabrini ortiz 300|50|2",
    "price": 125000,
    "url": "https://www.zonaprop.com.ar/propiedades/clasificado/veclapin-venta-departamento-2-ambientes-a-estrenar-en-villa-59669157.html",
+   "zone": "Villa Crespo"
+  },
+  "zonaprop:59690329": {
+   "first_seen": "2026-12-13T03:21:27+00:00",
+   "key": "malabia 1100|135000|54|2",
+   "place": "malabia 1100|55|2",
+   "price": 135000,
+   "url": "https://www.zonaprop.com.ar/propiedades/clasificado/veclapin-departamento-en-villa-crespo-59690329.html",
    "zone": "Villa Crespo"
   },
   "zonaprop:59692379": {
@@ -2112,9 +2120,9 @@
   },
   "zonaprop:60511735": {
    "first_seen": "2026-11-07T18:23:42+00:00",
-   "key": "julian alvarez 548|123500|55|3",
+   "key": "julian alvarez 548|120000|55|3",
    "place": "julian alvarez 548|55|3",
-   "price": 123500,
+   "price": 120000,
    "url": "https://www.zonaprop.com.ar/propiedades/clasificado/veclapin-departamento-3-ambientes-externo-con-balcon-super-60511735.html",
    "zone": "Villa Crespo"
   },
@@ -2517,6 +2525,38 @@
    "price": 120000,
    "url": "https://www.zonaprop.com.ar/propiedades/clasificado/veclapin-balcon-terraza-vista-abierta-duplex-2-ambientes-60884300.html",
    "zone": "Colegiales"
+  },
+  "zonaprop:60892151": {
+   "first_seen": "2026-12-13T03:21:27+00:00",
+   "key": "monroe 2500|139900|80|3",
+   "place": "monroe 2500|80|3",
+   "price": 139900,
+   "url": "https://www.zonaprop.com.ar/propiedades/clasificado/veclapin-venta-dpto-3-amb-con-balcon-en-belgrano-60892151.html",
+   "zone": "Belgrano"
+  },
+  "zonaprop:60919623": {
+   "first_seen": "2026-12-13T03:21:27+00:00",
+   "key": "cespedes 3440|123000|59|3",
+   "place": "cespedes 3440|60|3",
+   "price": 123000,
+   "url": "https://www.zonaprop.com.ar/propiedades/clasificado/veclapin-venta-de-departamento-3-ambientes-con-balcon-en-60919623.html",
+   "zone": "Colegiales"
+  },
+  "zonaprop:60920895": {
+   "first_seen": "2026-12-13T03:21:27+00:00",
+   "key": "warnes 400|138000|60|2",
+   "place": "warnes 400|60|2",
+   "price": 138000,
+   "url": "https://www.zonaprop.com.ar/propiedades/clasificado/veclapin-departamento-en-venta-2-ambientes-balcon-terraza-60920895.html",
+   "zone": "Villa Crespo"
+  },
+  "zonaprop:60931199": {
+   "first_seen": "2026-12-13T03:21:27+00:00",
+   "key": "guemes 3700|140000|63|3",
+   "place": "guemes 3700|65|3",
+   "price": 140000,
+   "url": "https://www.zonaprop.com.ar/propiedades/clasificado/veclapin-palermo-3-ambientes-al-frente-con-balcon-63-m-sup2--60931199.html",
+   "zone": "Botánico"
   }
  },
  "meta": {
