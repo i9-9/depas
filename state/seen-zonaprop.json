@@ -2557,6 +2557,22 @@
    "price": 140000,
    "url": "https://www.zonaprop.com.ar/propiedades/clasificado/veclapin-palermo-3-ambientes-al-frente-con-balcon-63-m-sup2--60931199.html",
    "zone": "Botánico"
+  },
+  "zonaprop:60949290": {
+   "first_seen": "2026-12-15T09:08:13+00:00",
+   "key": "melian 2253|130000|59|2",
+   "place": "melian 2253|60|2",
+   "price": 130000,
+   "url": "https://www.zonaprop.com.ar/propiedades/clasificado/veclapin-venta-2-ambientes-con-balcon-al-frente-y-patio-en-60949290.html",
+   "zone": "Belgrano"
+  },
+  "zonaprop:60954799": {
+   "first_seen": "2026-12-15T09:08:13+00:00",
+   "key": "la pampa 2926|129000|50|2",
+   "place": "la pampa 2926|50|2",
+   "price": 129000,
+   "url": "https://www.zonaprop.com.ar/propiedades/clasificado/veclapin-2-ambientes-en-venta-belgrano!-60954799.html",
+   "zone": "Belgrano"
   }
  },
  "meta": {

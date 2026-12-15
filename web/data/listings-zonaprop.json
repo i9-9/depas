@@ -1,5 +1,5 @@
 {
- "last_change": "2026-12-13T03:21:27+00:00",
+ "last_change": "2026-12-15T09:08:13+00:00",
  "listings": [
   {
    "active": true,
@@ -2590,11 +2590,12 @@
    "reno_usd_m2": 375,
    "roi_base": 0.2179,
    "roi_hard": 0.0605,
-   "score": 3,
+   "score": 4,
    "seventy_offer_usd": 112280,
    "site": "zonaprop",
    "tags": [
     "m² sin verificar",
+    "metro barato",
     "aire amplio"
    ],
    "title": "Ubicado sobre la reconocida Blanco Encalada, en el corazón de Belgrano R, este departament",
@@ -3313,7 +3314,7 @@
    "zone": ""
   },
   {
-   "active": true,
+   "active": false,
    "address": "Scalabrini Ortiz  al 300",
    "address_unverified": false,
    "air_usd": null,
@@ -3333,7 +3334,7 @@
    "expensas_ars": null,
    "expensas_text": "",
    "first_seen": "2026-11-07T18:23:42+00:00",
-   "gone_at": null,
+   "gone_at": "2026-12-15T09:08:13+00:00",
    "id": "zonaprop:59379668",
    "max_offer_usd": null,
    "neto_base_usd": null,
@@ -4123,7 +4124,7 @@
    "zone_unverified": false
   },
   {
-   "active": false,
+   "active": true,
    "address": "Palpa 2900",
    "address_unverified": true,
    "air_usd": null,
@@ -4137,13 +4138,13 @@
    "breakeven_exit_usd_m2": null,
    "closing_ref_usd": 118203,
    "cochera": null,
-   "days_seen": 0,
+   "days_seen": 38,
    "decision": null,
    "exit_usd_m2": null,
    "expensas_ars": 171000,
    "expensas_text": "$ 171.000 Expensas",
    "first_seen": "2026-11-07T18:23:42+00:00",
-   "gone_at": "2026-12-10T02:00:29+00:00",
+   "gone_at": null,
    "id": "zonaprop:59615902",
    "max_offer_usd": null,
    "neto_base_usd": null,
@@ -4172,8 +4173,8 @@
    "title": "3 ambientes al contrafrente en excelente ubicación residencial Y A 2 cuadras de avda. Fede",
    "url": "https://www.zonaprop.com.ar/propiedades/clasificado/veclapin-palpa-2987-colegiales-3-amb.-al-cfte.-c-vista-59615902.html",
    "usd_per_m2": 2085,
-   "vs_median_n": 8,
-   "vs_median_pct": -6,
+   "vs_median_n": 10,
+   "vs_median_pct": -5,
    "zone": "Colegiales",
    "zone_unverified": false
   },
@@ -4486,7 +4487,7 @@
    "area_covered": null,
    "area_semi": null,
    "area_total": 61.0,
-   "blurb": "USD 130.000\n7%\n61 m² tot.\n3 amb.\n2 dorm.\n1 baño\nOlleros al 3200\nColegiales, Capital Federal\nDepartamento de 3 ambientes al frente con balcón corrido! Buen estado generalCocina office independiente con amoblamiento completo bajo mesada y alacenasBaño completo c/bañeraDos amplios dormitorios, placares con interiores completos. Baulera individual. Apto crédito! En cumplimiento a la ley 5115, se informa que el inmueble es accesible para personas con discapacidades físicas. cucicba Mat. N° 27/67\nWhat",
+   "blurb": "USD 130.000\n61 m² tot.\n3 amb.\n2 dorm.\n1 baño\nOlleros al 3200\nColegiales, Capital Federal\nDepartamento de 3 ambientes al frente con balcón corrido! Buen estado generalCocina office independiente con amoblamiento completo bajo mesada y alacenasBaño completo c/bañeraDos amplios dormitorios, placares con interiores completos. Baulera individual. Apto crédito! En cumplimiento a la ley 5115, se informa que el inmueble es accesible para personas con discapacidades físicas. cucicba Mat. N° 27/67\nWhatsAp",
    "breakeven_exit_usd_m2": null,
    "closing_ref_usd": 124930,
    "cochera": null,
@@ -5031,7 +5032,7 @@
    "zone_unverified": false
   },
   {
-   "active": true,
+   "active": false,
    "address": "AV. Estado DE Israel al 4500",
    "address_unverified": false,
    "air_usd": null,
@@ -5051,7 +5052,7 @@
    "expensas_ars": 85000,
    "expensas_text": "$ 85.000 Expensas",
    "first_seen": "2026-11-07T18:23:42+00:00",
-   "gone_at": null,
+   "gone_at": "2026-12-15T09:08:13+00:00",
    "id": "zonaprop:59775783",
    "max_offer_usd": null,
    "neto_base_usd": null,
@@ -10233,7 +10234,7 @@
    "zone_unverified": false
   },
   {
-   "active": true,
+   "active": false,
    "address": "cramer 780",
    "address_unverified": false,
    "air_usd": null,
@@ -10253,7 +10254,7 @@
    "expensas_ars": null,
    "expensas_text": "",
    "first_seen": "2026-11-20T19:39:27+00:00",
-   "gone_at": null,
+   "gone_at": "2026-12-15T09:08:13+00:00",
    "id": "zonaprop:60342033",
    "max_offer_usd": null,
    "neto_base_usd": null,
@@ -14129,7 +14130,7 @@
    "zone_unverified": false
   },
   {
-   "active": true,
+   "active": false,
    "address": "Avenida Forest 400",
    "address_unverified": false,
    "air_usd": null,
@@ -14149,7 +14150,7 @@
    "expensas_ars": 302000,
    "expensas_text": "$ 302.000 Expensas",
    "first_seen": "2026-11-13T18:52:12+00:00",
-   "gone_at": null,
+   "gone_at": "2026-12-15T09:08:13+00:00",
    "id": "zonaprop:60698310",
    "max_offer_usd": null,
    "neto_base_usd": null,
@@ -14186,7 +14187,7 @@
    "zone_unverified": false
   },
   {
-   "active": true,
+   "active": false,
    "address": "Julián Álvarez 252",
    "address_unverified": false,
    "air_usd": null,
@@ -14206,7 +14207,7 @@
    "expensas_ars": 280000,
    "expensas_text": "$ 280.000 Expensas",
    "first_seen": "2026-12-03T13:52:37+00:00",
-   "gone_at": null,
+   "gone_at": "2026-12-15T09:08:13+00:00",
    "id": "zonaprop:60698918",
    "max_offer_usd": null,
    "neto_base_usd": null,
@@ -15548,12 +15549,11 @@
    "reno_usd_m2": 375,
    "roi_base": null,
    "roi_hard": null,
-   "score": 1,
+   "score": 0,
    "seventy_offer_usd": null,
    "site": "zonaprop",
    "tags": [
-    "m² sin verificar",
-    "metro barato"
+    "m² sin verificar"
    ],
    "title": "Venta de Departamento 3 ambientes con balcon en Colegiales, Capital Federal. cespedes Y al",
    "url": "https://www.zonaprop.com.ar/propiedades/clasificado/veclapin-venta-de-departamento-3-ambientes-con-balcon-en-60919623.html",
@@ -15674,6 +15674,120 @@
    "vs_median_n": null,
    "vs_median_pct": null,
    "zone": "Botánico",
+   "zone_unverified": false
+  },
+  {
+   "active": true,
+   "address": "Avenida Melián 2253",
+   "address_unverified": false,
+   "air_usd": 48475,
+   "ambientes": 2,
+   "antiguedad_years": null,
+   "area": 59.0,
+   "area_covered": null,
+   "area_semi": null,
+   "area_total": 59.0,
+   "blurb": "USD 130.000\n$ 170.000 Expensas\n59 m² tot.\n2 amb.\n1 dorm.\n1 baño\nAvenida Melián 2253\nBelgrano R, Belgrano\nUn balcón al frente con vista a las copas de los árboles de Av. Melián y un patio propio donde armar un rincón verde. Este 2 ambientes en Belgrano R tiene dos espacios al aire libre para disfrutar en distintos momentos del día. Está en el primer piso de Av. Melián 2253, entre Olazábal y Blanco Encalada. Cuenta con living comedor, cocina independiente, un dormitorio y baño completo. El edifici",
+   "breakeven_exit_usd_m2": 3262,
+   "closing_ref_usd": 124930,
+   "cochera": null,
+   "days_seen": 0,
+   "decision": "negociar",
+   "exit_usd_m2": 3400,
+   "expensas_ars": 170000,
+   "expensas_text": "$ 170.000 Expensas",
+   "first_seen": "2026-12-15T09:08:13+00:00",
+   "gone_at": null,
+   "id": "zonaprop:60949290",
+   "max_offer_usd": 136821,
+   "neto_base_usd": 31283,
+   "neto_hard_usd": 7366,
+   "old_price": null,
+   "photo": "https://imgar.zonapropcdn.com/avisos/1/00/60/94/92/90/720x532/2098431636.jpg",
+   "piso": null,
+   "price": 130000,
+   "price_drops": 0,
+   "price_history": [
+    {
+     "date": "2026-12-15T09:08:13+00:00",
+     "price": 130000
+    }
+   ],
+   "price_source": "card",
+   "reno_usd_m2": 375,
+   "roi_base": 0.1964,
+   "roi_hard": 0.0424,
+   "score": 2,
+   "seventy_offer_usd": 118295,
+   "site": "zonaprop",
+   "tags": [
+    "m² sin verificar",
+    "sobre presupuesto",
+    "aire amplio"
+   ],
+   "title": "Un balcón al frente con vista a las copas de los árboles de Av. Melián y un patio propio d",
+   "url": "https://www.zonaprop.com.ar/propiedades/clasificado/veclapin-venta-2-ambientes-con-balcon-al-frente-y-patio-en-60949290.html",
+   "usd_per_m2": 2203,
+   "vs_median_n": 25,
+   "vs_median_pct": -7,
+   "zone": "Belgrano",
+   "zone_unverified": false
+  },
+  {
+   "active": true,
+   "address": "LA PAMPA 2926. Entre Cramer y Conesa",
+   "address_unverified": false,
+   "air_usd": 22250,
+   "ambientes": 2,
+   "antiguedad_years": 20,
+   "area": 50.0,
+   "area_covered": null,
+   "area_semi": null,
+   "area_total": 50.0,
+   "blurb": "USD 129.000\n$ 300.000 Expensas\n50 m² tot.\n2 amb.\n1 baño\nLA PAMPA 2926. Entre Cramer y Conesa\nBelgrano, Capital Federal\n2 ambientes con balcón, en venta, belgrano! Apto crédito! A mts de Av. Cramer, a 2 cuadras de la Est. Belgrano R y a 5 de Av. Cabildo (Subte D)! Living comedor con salida a balcón al frente, cocina independiente con hermoso ventanal al frente, baño completo y dormitorio separado con placard y salida a hermoso patio intermo. Edificio de 20 años de antiguedad en excelente estado d",
+   "breakeven_exit_usd_m2": 3732,
+   "closing_ref_usd": 123969,
+   "cochera": null,
+   "days_seen": 0,
+   "decision": "descartar",
+   "exit_usd_m2": 3400,
+   "expensas_ars": 300000,
+   "expensas_text": "$ 300.000 Expensas",
+   "first_seen": "2026-12-15T09:08:13+00:00",
+   "gone_at": null,
+   "id": "zonaprop:60954799",
+   "max_offer_usd": 115106,
+   "neto_base_usd": 6131,
+   "neto_hard_usd": -15005,
+   "old_price": null,
+   "photo": "https://imgar.zonapropcdn.com/avisos/1/00/60/95/47/99/720x532/2098571972.jpg",
+   "piso": null,
+   "price": 129000,
+   "price_drops": 0,
+   "price_history": [
+    {
+     "date": "2026-12-15T09:08:13+00:00",
+     "price": 129000
+    }
+   ],
+   "price_source": "card",
+   "reno_usd_m2": 375,
+   "roi_base": 0.0395,
+   "roi_hard": -0.089,
+   "score": -2,
+   "seventy_offer_usd": 100250,
+   "site": "zonaprop",
+   "tags": [
+    "m² sin verificar",
+    "sobre presupuesto",
+    "expensas altas"
+   ],
+   "title": "2 ambientes con balcón, en venta, belgrano! Apto crédito! A mts de Av. Cramer, a 2 cuadras",
+   "url": "https://www.zonaprop.com.ar/propiedades/clasificado/veclapin-2-ambientes-en-venta-belgrano!-60954799.html",
+   "usd_per_m2": 2580,
+   "vs_median_n": 25,
+   "vs_median_pct": 9,
+   "zone": "Belgrano",
    "zone_unverified": false
   }
  ]
