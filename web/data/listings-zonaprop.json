@@ -1,5 +1,5 @@
 {
- "last_change": "2026-12-16T20:46:59+00:00",
+ "last_change": "2026-12-17T01:56:10+00:00",
  "listings": [
   {
    "active": true,
@@ -1503,7 +1503,7 @@
    "zone": ""
   },
   {
-   "active": false,
+   "active": true,
    "address": "Rojas 1892",
    "address_unverified": false,
    "air_usd": null,
@@ -1517,13 +1517,13 @@
    "breakeven_exit_usd_m2": null,
    "closing_ref_usd": 129373,
    "cochera": true,
-   "days_seen": 0,
+   "days_seen": 40,
    "decision": null,
    "exit_usd_m2": null,
    "expensas_ars": null,
    "expensas_text": "",
    "first_seen": "2026-11-07T18:23:42+00:00",
-   "gone_at": "2026-12-16T20:46:59+00:00",
+   "gone_at": null,
    "id": "zonaprop:57754318",
    "max_offer_usd": null,
    "neto_base_usd": null,
@@ -1554,8 +1554,8 @@
    "title": "Unidad de 2 ambientes al frente de 69m2 | Villa CrespoCocina americana, living comedor con",
    "url": "https://www.zonaprop.com.ar/propiedades/clasificado/veclapin-departamento-en-venta-de-2-ambientes-en-villa-crespo-57754318.html",
    "usd_per_m2": 2362,
-   "vs_median_n": 47,
-   "vs_median_pct": 3,
+   "vs_median_n": 46,
+   "vs_median_pct": 0,
    "zone": "Villa Crespo",
    "zone_unverified": false
   },
@@ -5891,7 +5891,7 @@
    "zone": "Palermo Chico"
   },
   {
-   "active": false,
+   "active": true,
    "address": "Vera al 800",
    "address_unverified": false,
    "air_usd": null,
@@ -5905,13 +5905,13 @@
    "breakeven_exit_usd_m2": null,
    "closing_ref_usd": 127813,
    "cochera": null,
-   "days_seen": 0,
+   "days_seen": 40,
    "decision": null,
    "exit_usd_m2": null,
    "expensas_ars": null,
    "expensas_text": "",
    "first_seen": "2026-11-07T18:23:42+00:00",
-   "gone_at": "2026-12-16T20:46:59+00:00",
+   "gone_at": null,
    "id": "zonaprop:59914228",
    "max_offer_usd": null,
    "neto_base_usd": null,
@@ -5942,8 +5942,8 @@
    "title": "Departamento 2 Ambientes con Gran Balcón al Norte – Villa CrespoVera 885 – Buenos AiresExc",
    "url": "https://www.zonaprop.com.ar/propiedades/clasificado/veclapin-departamento-2-ambientes-villa-crespo-a-estrenar-59914228.html",
    "usd_per_m2": 2509,
-   "vs_median_n": 47,
-   "vs_median_pct": 10,
+   "vs_median_n": 46,
+   "vs_median_pct": 6,
    "zone": "Villa Crespo",
    "zone_unverified": false
   },
