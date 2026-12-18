@@ -1,5 +1,5 @@
 {
- "last_change": "2026-12-18T17:16:14+00:00",
+ "last_change": "2026-12-18T21:37:58+00:00",
  "listings": [
   {
    "active": true,
@@ -2411,7 +2411,7 @@
    "zone": "Barrio Norte"
   },
   {
-   "active": true,
+   "active": false,
    "address": "Fitz Roy al 2400 8 Fte Balcon Super Luminoso",
    "address_unverified": false,
    "air_usd": 0,
@@ -2431,7 +2431,7 @@
    "expensas_ars": 152500,
    "expensas_text": "$ 152.500 Expensas",
    "first_seen": "2026-10-10T14:42:59+00:00",
-   "gone_at": null,
+   "gone_at": "2026-12-18T21:37:58+00:00",
    "id": "zonaprop:58803540",
    "max_offer_usd": null,
    "neto_base_usd": null,
@@ -4105,12 +4105,11 @@
    "reno_usd_m2": 375,
    "roi_base": 0.2208,
    "roi_hard": 0.0607,
-   "score": 3,
+   "score": 2,
    "seventy_offer_usd": 112280,
    "site": "zonaprop",
    "tags": [
     "m² sin verificar",
-    "metro barato",
     "expensas altas",
     "aire amplio"
    ],
@@ -12053,12 +12052,11 @@
    "reno_usd_m2": 375,
    "roi_base": 0.2268,
    "roi_hard": 0.067,
-   "score": 4,
+   "score": 3,
    "seventy_offer_usd": 116290,
    "site": "zonaprop",
    "tags": [
     "m² sin verificar",
-    "metro barato",
     "aire amplio"
    ],
    "title": "Se ofrece este departamento en venta ubicado en Belgrano C, una excelente zona residencial",
@@ -15227,7 +15225,7 @@
    "zone_unverified": false
   },
   {
-   "active": true,
+   "active": false,
    "address": "Serrano al 800",
    "address_unverified": false,
    "air_usd": null,
@@ -15247,7 +15245,7 @@
    "expensas_ars": null,
    "expensas_text": "",
    "first_seen": "2026-12-01T00:35:06+00:00",
-   "gone_at": null,
+   "gone_at": "2026-12-18T21:37:58+00:00",
    "id": "zonaprop:60834389",
    "max_offer_usd": null,
    "neto_base_usd": null,
