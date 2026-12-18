@@ -1,5 +1,5 @@
 {
- "last_change": "2026-12-18T02:47:08+00:00",
+ "last_change": "2026-12-18T17:16:14+00:00",
  "listings": [
   {
    "active": true,
@@ -2411,7 +2411,7 @@
    "zone": "Barrio Norte"
   },
   {
-   "active": false,
+   "active": true,
    "address": "Fitz Roy al 2400 8 Fte Balcon Super Luminoso",
    "address_unverified": false,
    "air_usd": 0,
@@ -2425,13 +2425,13 @@
    "breakeven_exit_usd_m2": null,
    "closing_ref_usd": 124930,
    "cochera": null,
-   "days_seen": 64,
+   "days_seen": 69,
    "decision": null,
    "exit_usd_m2": 2750,
    "expensas_ars": 152500,
    "expensas_text": "$ 152.500 Expensas",
    "first_seen": "2026-10-10T14:42:59+00:00",
-   "gone_at": "2026-12-18T02:47:08+00:00",
+   "gone_at": null,
    "id": "zonaprop:58803540",
    "max_offer_usd": null,
    "neto_base_usd": null,
@@ -2461,8 +2461,8 @@
    "title": "Edificio de 8 pisos de 45 años, con encargado sin vivienda (media jornada). Dos unidades p",
    "url": "https://www.zonaprop.com.ar/propiedades/clasificado/veclapin-departamento-en-fitz-roy-2400-8-balcon-super-luminoso-58803540.html",
    "usd_per_m2": 2500,
-   "vs_median_n": 68,
-   "vs_median_pct": 18,
+   "vs_median_n": 8,
+   "vs_median_pct": 0,
    "zone": "Palermo Hollywood",
    "zone_unverified": false
   },
@@ -11104,7 +11104,7 @@
    "zone": "Barrio Norte"
   },
   {
-   "active": true,
+   "active": false,
    "address": "FRENCH 2700",
    "address_unverified": false,
    "air_usd": 1125,
@@ -11124,7 +11124,7 @@
    "expensas_ars": 290000,
    "expensas_text": "$ 290.000 Expensas",
    "first_seen": "2026-10-10T04:06:21+00:00",
-   "gone_at": null,
+   "gone_at": "2026-12-18T17:16:14+00:00",
    "id": "zonaprop:60393807",
    "max_offer_usd": 104095,
    "neto_base_usd": -15067,
@@ -13388,7 +13388,7 @@
    "zone_unverified": false
   },
   {
-   "active": true,
+   "active": false,
    "address": "Mariscal Antonio Jose De Sucre 1552",
    "address_unverified": false,
    "air_usd": 26376,
@@ -13408,7 +13408,7 @@
    "expensas_ars": 360000,
    "expensas_text": "$ 360.000 Expensas",
    "first_seen": "2026-11-02T21:05:58+00:00",
-   "gone_at": null,
+   "gone_at": "2026-12-18T17:16:14+00:00",
    "id": "zonaprop:60602187",
    "max_offer_usd": 126454,
    "neto_base_usd": 8623,
