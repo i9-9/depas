@@ -1,5 +1,5 @@
 {
- "last_change": "2026-12-17T21:43:46+00:00",
+ "last_change": "2026-12-18T02:47:08+00:00",
  "listings": [
   {
    "active": true,
@@ -2411,7 +2411,7 @@
    "zone": "Barrio Norte"
   },
   {
-   "active": true,
+   "active": false,
    "address": "Fitz Roy al 2400 8 Fte Balcon Super Luminoso",
    "address_unverified": false,
    "air_usd": 0,
@@ -2431,7 +2431,7 @@
    "expensas_ars": 152500,
    "expensas_text": "$ 152.500 Expensas",
    "first_seen": "2026-10-10T14:42:59+00:00",
-   "gone_at": null,
+   "gone_at": "2026-12-18T02:47:08+00:00",
    "id": "zonaprop:58803540",
    "max_offer_usd": null,
    "neto_base_usd": null,
@@ -11104,7 +11104,7 @@
    "zone": "Barrio Norte"
   },
   {
-   "active": false,
+   "active": true,
    "address": "FRENCH 2700",
    "address_unverified": false,
    "air_usd": 1125,
@@ -11118,13 +11118,13 @@
    "breakeven_exit_usd_m2": 3457,
    "closing_ref_usd": 133579,
    "cochera": null,
-   "days_seen": 68,
+   "days_seen": 69,
    "decision": "descartar",
    "exit_usd_m2": 2750,
    "expensas_ars": 290000,
    "expensas_text": "$ 290.000 Expensas",
    "first_seen": "2026-10-10T04:06:21+00:00",
-   "gone_at": "2026-12-17T21:43:46+00:00",
+   "gone_at": null,
    "id": "zonaprop:60393807",
    "max_offer_usd": 104095,
    "neto_base_usd": -15067,
@@ -14597,7 +14597,7 @@
    "zone_unverified": false
   },
   {
-   "active": true,
+   "active": false,
    "address": "Avenida Estado de Israel 4600",
    "address_unverified": false,
    "air_usd": null,
@@ -14617,7 +14617,7 @@
    "expensas_ars": 200000,
    "expensas_text": "$ 200.000 Expensas",
    "first_seen": "2026-11-23T01:23:11+00:00",
-   "gone_at": null,
+   "gone_at": "2026-12-18T02:47:08+00:00",
    "id": "zonaprop:60774341",
    "max_offer_usd": null,
    "neto_base_usd": null,
