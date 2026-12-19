@@ -1,5 +1,5 @@
 {
- "last_change": "2026-12-18T21:37:58+00:00",
+ "last_change": "2026-12-19T16:23:20+00:00",
  "listings": [
   {
    "active": true,
@@ -2411,7 +2411,7 @@
    "zone": "Barrio Norte"
   },
   {
-   "active": false,
+   "active": true,
    "address": "Fitz Roy al 2400 8 Fte Balcon Super Luminoso",
    "address_unverified": false,
    "air_usd": 0,
@@ -2425,13 +2425,13 @@
    "breakeven_exit_usd_m2": null,
    "closing_ref_usd": 124930,
    "cochera": null,
-   "days_seen": 69,
+   "days_seen": 70,
    "decision": null,
    "exit_usd_m2": 2750,
    "expensas_ars": 152500,
    "expensas_text": "$ 152.500 Expensas",
    "first_seen": "2026-10-10T14:42:59+00:00",
-   "gone_at": "2026-12-18T21:37:58+00:00",
+   "gone_at": null,
    "id": "zonaprop:58803540",
    "max_offer_usd": null,
    "neto_base_usd": null,
@@ -4591,7 +4591,7 @@
    "zone_unverified": false
   },
   {
-   "active": true,
+   "active": false,
    "address": "Malabia al 1100",
    "address_unverified": false,
    "air_usd": null,
@@ -4611,7 +4611,7 @@
    "expensas_ars": null,
    "expensas_text": "",
    "first_seen": "2026-12-13T03:21:27+00:00",
-   "gone_at": null,
+   "gone_at": "2026-12-19T16:23:20+00:00",
    "id": "zonaprop:59690329",
    "max_offer_usd": null,
    "neto_base_usd": null,
@@ -6291,7 +6291,7 @@
    "zone": "Recoleta"
   },
   {
-   "active": true,
+   "active": false,
    "address": "Mcal. Antonio José de Sucre al 1500",
    "address_unverified": false,
    "air_usd": 23351,
@@ -6311,7 +6311,7 @@
    "expensas_ars": 350000,
    "expensas_text": "$ 350.000 Expensas",
    "first_seen": "2026-12-02T09:29:43+00:00",
-   "gone_at": null,
+   "gone_at": "2026-12-19T16:23:20+00:00",
    "id": "zonaprop:59988117",
    "max_offer_usd": 124174,
    "neto_base_usd": 5807,
@@ -9840,7 +9840,7 @@
    "zone_unverified": false
   },
   {
-   "active": true,
+   "active": false,
    "address": "Thames al 300",
    "address_unverified": false,
    "air_usd": null,
@@ -9860,7 +9860,7 @@
    "expensas_ars": 135000,
    "expensas_text": "$ 135.000 Expensas",
    "first_seen": "2026-11-13T18:52:12+00:00",
-   "gone_at": null,
+   "gone_at": "2026-12-19T16:23:20+00:00",
    "id": "zonaprop:60305564",
    "max_offer_usd": null,
    "neto_base_usd": null,
@@ -15225,7 +15225,7 @@
    "zone_unverified": false
   },
   {
-   "active": false,
+   "active": true,
    "address": "Serrano al 800",
    "address_unverified": false,
    "air_usd": null,
@@ -15239,13 +15239,13 @@
    "breakeven_exit_usd_m2": null,
    "closing_ref_usd": 116185,
    "cochera": true,
-   "days_seen": 0,
+   "days_seen": 18,
    "decision": null,
    "exit_usd_m2": null,
    "expensas_ars": null,
    "expensas_text": "",
    "first_seen": "2026-12-01T00:35:06+00:00",
-   "gone_at": "2026-12-18T21:37:58+00:00",
+   "gone_at": null,
    "id": "zonaprop:60834389",
    "max_offer_usd": null,
    "neto_base_usd": null,
@@ -15277,8 +15277,8 @@
    "title": "Venta de departamento de 2 ambientes con balcón al contrafrente a estrenarAmplitud, calida",
    "url": "https://www.zonaprop.com.ar/propiedades/clasificado/veclapin-venta-departamento-2-ambientes-a-estrenar-en-villa-60834389.html",
    "usd_per_m2": 2084,
-   "vs_median_n": 48,
-   "vs_median_pct": -11,
+   "vs_median_n": 45,
+   "vs_median_pct": -12,
    "zone": "Villa Crespo",
    "zone_unverified": false
   },
@@ -15800,7 +15800,7 @@
    "zone_unverified": false
   },
   {
-   "active": true,
+   "active": false,
    "address": "Loyola 1500",
    "address_unverified": false,
    "air_usd": null,
@@ -15820,7 +15820,7 @@
    "expensas_ars": 250000,
    "expensas_text": "$ 250.000 Expensas",
    "first_seen": "2026-12-16T20:46:59+00:00",
-   "gone_at": null,
+   "gone_at": "2026-12-19T16:23:20+00:00",
    "id": "zonaprop:60970201",
    "max_offer_usd": null,
    "neto_base_usd": null,
