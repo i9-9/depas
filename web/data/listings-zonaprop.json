@@ -1,5 +1,5 @@
 {
- "last_change": "2026-12-19T16:23:20+00:00",
+ "last_change": "2026-12-19T20:44:09+00:00",
  "listings": [
   {
    "active": true,
@@ -192,7 +192,7 @@
    "zone": "Barrio Norte"
   },
   {
-   "active": true,
+   "active": false,
    "address": "Tres Arroyos 397",
    "address_unverified": false,
    "air_usd": null,
@@ -212,7 +212,7 @@
    "expensas_ars": 220000,
    "expensas_text": "$ 220.000 Expensas",
    "first_seen": "2026-11-07T18:23:42+00:00",
-   "gone_at": null,
+   "gone_at": "2026-12-19T20:44:09+00:00",
    "id": "zonaprop:52868991",
    "max_offer_usd": null,
    "neto_base_usd": null,
@@ -1268,7 +1268,7 @@
    "zone": "Barrio Norte"
   },
   {
-   "active": true,
+   "active": false,
    "address": "French",
    "address_unverified": false,
    "air_usd": 34375,
@@ -1288,7 +1288,7 @@
    "expensas_ars": 220000,
    "expensas_text": "$ 220.000 Expensas",
    "first_seen": "2026-10-10T01:31:10+00:00",
-   "gone_at": null,
+   "gone_at": "2026-12-19T20:44:09+00:00",
    "id": "zonaprop:57416646",
    "max_offer_usd": 115219,
    "neto_base_usd": 18580,
@@ -2411,7 +2411,7 @@
    "zone": "Barrio Norte"
   },
   {
-   "active": true,
+   "active": false,
    "address": "Fitz Roy al 2400 8 Fte Balcon Super Luminoso",
    "address_unverified": false,
    "air_usd": 0,
@@ -2431,7 +2431,7 @@
    "expensas_ars": 152500,
    "expensas_text": "$ 152.500 Expensas",
    "first_seen": "2026-10-10T14:42:59+00:00",
-   "gone_at": null,
+   "gone_at": "2026-12-19T20:44:09+00:00",
    "id": "zonaprop:58803540",
    "max_offer_usd": null,
    "neto_base_usd": null,
@@ -4591,7 +4591,7 @@
    "zone_unverified": false
   },
   {
-   "active": false,
+   "active": true,
    "address": "Malabia al 1100",
    "address_unverified": false,
    "air_usd": null,
@@ -4605,13 +4605,13 @@
    "breakeven_exit_usd_m2": null,
    "closing_ref_usd": 129735,
    "cochera": null,
-   "days_seen": 0,
+   "days_seen": 6,
    "decision": null,
    "exit_usd_m2": null,
    "expensas_ars": null,
    "expensas_text": "",
    "first_seen": "2026-12-13T03:21:27+00:00",
-   "gone_at": "2026-12-19T16:23:20+00:00",
+   "gone_at": null,
    "id": "zonaprop:59690329",
    "max_offer_usd": null,
    "neto_base_usd": null,
@@ -4643,7 +4643,7 @@
    "title": "Dos ambientes a estrenar 41 m2 zona Movistar Arena con piscina!! Con balcón muy luminoso a",
    "url": "https://www.zonaprop.com.ar/propiedades/clasificado/veclapin-departamento-en-villa-crespo-59690329.html",
    "usd_per_m2": 2500,
-   "vs_median_n": 49,
+   "vs_median_n": 44,
    "vs_median_pct": 6,
    "zone": "Villa Crespo",
    "zone_unverified": false
@@ -13559,7 +13559,7 @@
    "zone_unverified": false
   },
   {
-   "active": true,
+   "active": false,
    "address": "Juncal 2300",
    "address_unverified": false,
    "air_usd": null,
@@ -13579,7 +13579,7 @@
    "expensas_ars": 240000,
    "expensas_text": "$ 240.000 Expensas",
    "first_seen": "2026-11-04T18:58:48+00:00",
-   "gone_at": null,
+   "gone_at": "2026-12-19T20:44:09+00:00",
    "id": "zonaprop:60614938",
    "max_offer_usd": null,
    "neto_base_usd": null,
@@ -15800,7 +15800,7 @@
    "zone_unverified": false
   },
   {
-   "active": false,
+   "active": true,
    "address": "Loyola 1500",
    "address_unverified": false,
    "air_usd": null,
@@ -15814,13 +15814,13 @@
    "breakeven_exit_usd_m2": null,
    "closing_ref_usd": 134060,
    "cochera": true,
-   "days_seen": 0,
+   "days_seen": 3,
    "decision": null,
    "exit_usd_m2": null,
    "expensas_ars": 250000,
    "expensas_text": "$ 250.000 Expensas",
    "first_seen": "2026-12-16T20:46:59+00:00",
-   "gone_at": "2026-12-19T16:23:20+00:00",
+   "gone_at": null,
    "id": "zonaprop:60970201",
    "max_offer_usd": null,
    "neto_base_usd": null,
