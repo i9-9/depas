@@ -1,5 +1,5 @@
 {
- "last_change": "2026-12-19T20:44:09+00:00",
+ "last_change": "2026-12-20T02:24:01+00:00",
  "listings": [
   {
    "active": true,
@@ -1268,7 +1268,7 @@
    "zone": "Barrio Norte"
   },
   {
-   "active": false,
+   "active": true,
    "address": "French",
    "address_unverified": false,
    "air_usd": 34375,
@@ -1282,13 +1282,13 @@
    "breakeven_exit_usd_m2": 2838,
    "closing_ref_usd": 115320,
    "cochera": null,
-   "days_seen": 54,
+   "days_seen": 71,
    "decision": "vigilar",
    "exit_usd_m2": 2750,
    "expensas_ars": 220000,
    "expensas_text": "$ 220.000 Expensas",
    "first_seen": "2026-10-10T01:31:10+00:00",
-   "gone_at": "2026-12-19T20:44:09+00:00",
+   "gone_at": null,
    "id": "zonaprop:57416646",
    "max_offer_usd": 115219,
    "neto_base_usd": 18580,
@@ -5210,13 +5210,12 @@
    "reno_usd_m2": 375,
    "roi_base": null,
    "roi_hard": null,
-   "score": 1,
+   "score": -1,
    "seventy_offer_usd": null,
    "site": "zonaprop",
    "tags": [
     "m² sin verificar",
-    "sobre presupuesto",
-    "metro muy barato"
+    "sobre presupuesto"
    ],
    "title": "Depto de 3 Ambientes. 1° por escalera. Al frente con Balcón Corrido. Sin expensas. Buen es",
    "url": "https://www.zonaprop.com.ar/propiedades/clasificado/veclapin-depto-3-amb-en-1-por-escalera-al-frente-bcon-59787908.html",
@@ -6116,13 +6115,12 @@
    "reno_usd_m2": 375,
    "roi_base": null,
    "roi_hard": null,
-   "score": 0,
+   "score": -1,
    "seventy_offer_usd": null,
    "site": "zonaprop",
    "tags": [
     "m² sin verificar",
-    "sobre presupuesto",
-    "metro barato"
+    "sobre presupuesto"
    ],
    "title": "Venta departamento de 3 ambientes contrafrente hall de entrada, cómodo living comedor, dos",
    "url": "https://www.zonaprop.com.ar/propiedades/clasificado/veclapin-venta-depto.-3-amb.-contrafrente-3er-piso-en-palermo-59940827.html",
@@ -13559,7 +13557,7 @@
    "zone_unverified": false
   },
   {
-   "active": false,
+   "active": true,
    "address": "Juncal 2300",
    "address_unverified": false,
    "air_usd": null,
@@ -13573,13 +13571,13 @@
    "breakeven_exit_usd_m2": null,
    "closing_ref_usd": 133098,
    "cochera": true,
-   "days_seen": 19,
+   "days_seen": 46,
    "decision": null,
    "exit_usd_m2": 2750,
    "expensas_ars": 240000,
    "expensas_text": "$ 240.000 Expensas",
    "first_seen": "2026-11-04T18:58:48+00:00",
-   "gone_at": "2026-12-19T20:44:09+00:00",
+   "gone_at": null,
    "id": "zonaprop:60614938",
    "max_offer_usd": null,
    "neto_base_usd": null,
@@ -15380,14 +15378,13 @@
    "reno_usd_m2": 375,
    "roi_base": null,
    "roi_hard": null,
-   "score": -3,
+   "score": -5,
    "seventy_offer_usd": null,
    "site": "zonaprop",
    "tags": [
     "ocupado",
     "m² sin verificar",
     "sobre presupuesto",
-    "metro muy barato",
     "expensas altas"
    ],
    "title": "Excelente semipiso de 2 ambientes con un gran balcón aterrazado y patio. Unidad muy lumino",
@@ -15800,7 +15797,7 @@
    "zone_unverified": false
   },
   {
-   "active": true,
+   "active": false,
    "address": "Loyola 1500",
    "address_unverified": false,
    "air_usd": null,
@@ -15820,7 +15817,7 @@
    "expensas_ars": 250000,
    "expensas_text": "$ 250.000 Expensas",
    "first_seen": "2026-12-16T20:46:59+00:00",
-   "gone_at": null,
+   "gone_at": "2026-12-20T02:24:01+00:00",
    "id": "zonaprop:60970201",
    "max_offer_usd": null,
    "neto_base_usd": null,
