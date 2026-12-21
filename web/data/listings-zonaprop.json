@@ -1,5 +1,5 @@
 {
- "last_change": "2026-12-21T02:31:09+00:00",
+ "last_change": "2026-12-21T20:43:29+00:00",
  "listings": [
   {
    "active": true,
@@ -1385,7 +1385,7 @@
    "zone_unverified": false
   },
   {
-   "active": true,
+   "active": false,
    "address": "Villarroel al 1200",
    "address_unverified": false,
    "air_usd": null,
@@ -1405,7 +1405,7 @@
    "expensas_ars": 206000,
    "expensas_text": "$ 206.000 Expensas",
    "first_seen": "2026-11-07T18:23:42+00:00",
-   "gone_at": null,
+   "gone_at": "2026-12-21T20:43:29+00:00",
    "id": "zonaprop:57460106",
    "max_offer_usd": null,
    "neto_base_usd": null,
@@ -4535,7 +4535,7 @@
    "zone_unverified": false
   },
   {
-   "active": true,
+   "active": false,
    "address": "Scalabrini Ortiz al 300",
    "address_unverified": false,
    "air_usd": null,
@@ -4555,7 +4555,7 @@
    "expensas_ars": 120000,
    "expensas_text": "$ 120.000 Expensas",
    "first_seen": "2026-11-07T18:23:42+00:00",
-   "gone_at": null,
+   "gone_at": "2026-12-21T20:43:29+00:00",
    "id": "zonaprop:59669157",
    "max_offer_usd": null,
    "neto_base_usd": null,
@@ -4917,7 +4917,7 @@
    "zone": ""
   },
   {
-   "active": true,
+   "active": false,
    "address": "Padilla 870",
    "address_unverified": false,
    "air_usd": null,
@@ -4937,7 +4937,7 @@
    "expensas_ars": 278000,
    "expensas_text": "$ 278.000 Expensas",
    "first_seen": "2026-11-07T18:23:42+00:00",
-   "gone_at": null,
+   "gone_at": "2026-12-21T20:43:29+00:00",
    "id": "zonaprop:59772653",
    "max_offer_usd": null,
    "neto_base_usd": null,
@@ -10691,7 +10691,7 @@
    "area_covered": null,
    "area_semi": null,
    "area_total": 63.0,
-   "blurb": "USD 135.000\n$ 150.000 Expensas\n63 m² tot.\n3 amb.\n2 dorm.\n1 baño\nAv. Federico Lacroze al 3700\nChacarita, Capital Federal\nVenta | departamento 3 ambientes con balcón | apto créditodepartamento de 3 ambientes al contrafrente, con balcón corrido y vista abierta al pulmón de manzana, ubicado en una excelente zona de Chacarita. La unidad cuenta con un cómodo living comedor con salida a un amplio balcón corrido con cerramiento vidriado, que aporta luminosidad y permite aprovecharlo como un espacio adic",
+   "blurb": "USD 135.000\n$ 150.000 Expensas\n63 m² tot.\n3 amb.\n2 dorm.\n1 baño\nAv. Federico Lacroze al 3700\nChacarita, Capital Federal\nVenta | departamento 3 ambientes con balcón | apto créditodepartamento de 3 ambientes al contrafrente, con balcón corrido y vista abierta al pulmón de manzana, ubicado en una excelente zona de Colegiales. La unidad cuenta con un cómodo living comedor con salida a un amplio balcón corrido con cerramiento vidriado, que aporta luminosidad y permite aprovecharlo como un espacio adi",
    "breakeven_exit_usd_m2": null,
    "closing_ref_usd": 129735,
    "cochera": null,
@@ -11101,7 +11101,7 @@
    "zone": "Barrio Norte"
   },
   {
-   "active": true,
+   "active": false,
    "address": "FRENCH 2700",
    "address_unverified": false,
    "air_usd": 1125,
@@ -11121,7 +11121,7 @@
    "expensas_ars": 290000,
    "expensas_text": "$ 290.000 Expensas",
    "first_seen": "2026-10-10T04:06:21+00:00",
-   "gone_at": null,
+   "gone_at": "2026-12-21T20:43:29+00:00",
    "id": "zonaprop:60393807",
    "max_offer_usd": 104095,
    "neto_base_usd": -15067,
@@ -13557,7 +13557,7 @@
    "zone_unverified": false
   },
   {
-   "active": true,
+   "active": false,
    "address": "Juncal 2300",
    "address_unverified": false,
    "air_usd": null,
@@ -13577,7 +13577,7 @@
    "expensas_ars": 240000,
    "expensas_text": "$ 240.000 Expensas",
    "first_seen": "2026-11-04T18:58:48+00:00",
-   "gone_at": null,
+   "gone_at": "2026-12-21T20:43:29+00:00",
    "id": "zonaprop:60614938",
    "max_offer_usd": null,
    "neto_base_usd": null,
@@ -14246,7 +14246,7 @@
    "zone_unverified": false
   },
   {
-   "active": false,
+   "active": true,
    "address": "Padilla 600",
    "address_unverified": false,
    "air_usd": null,
@@ -14260,13 +14260,13 @@
    "breakeven_exit_usd_m2": null,
    "closing_ref_usd": 120125,
    "cochera": true,
-   "days_seen": 0,
+   "days_seen": 37,
    "decision": null,
    "exit_usd_m2": null,
    "expensas_ars": 316000,
    "expensas_text": "$ 316.000 Expensas",
    "first_seen": "2026-11-14T01:15:19+00:00",
-   "gone_at": "2026-12-21T02:31:09+00:00",
+   "gone_at": null,
    "id": "zonaprop:60700361",
    "max_offer_usd": null,
    "neto_base_usd": null,
@@ -14298,8 +14298,8 @@
    "title": "Reservado A los 20 días de publicacion!! Si necesitás vender tu propiedad, contactanos hoy",
    "url": "https://www.zonaprop.com.ar/propiedades/clasificado/veclapin-dos-ambientes-al-frente-con-balcon-terraza-y-cochera-60700361.html",
    "usd_per_m2": 1736,
-   "vs_median_n": 58,
-   "vs_median_pct": -24,
+   "vs_median_n": 46,
+   "vs_median_pct": -26,
    "zone": "Villa Crespo",
    "zone_unverified": false
   },
@@ -15797,7 +15797,7 @@
    "zone_unverified": false
   },
   {
-   "active": false,
+   "active": true,
    "address": "Loyola 1500",
    "address_unverified": false,
    "air_usd": null,
@@ -15811,13 +15811,13 @@
    "breakeven_exit_usd_m2": null,
    "closing_ref_usd": 134060,
    "cochera": true,
-   "days_seen": 3,
+   "days_seen": 5,
    "decision": null,
    "exit_usd_m2": null,
    "expensas_ars": 250000,
    "expensas_text": "$ 250.000 Expensas",
    "first_seen": "2026-12-16T20:46:59+00:00",
-   "gone_at": "2026-12-20T02:24:01+00:00",
+   "gone_at": null,
    "id": "zonaprop:60970201",
    "max_offer_usd": null,
    "neto_base_usd": null,
@@ -15963,6 +15963,63 @@
    "vs_median_n": 8,
    "vs_median_pct": 12,
    "zone": "Palermo Hollywood",
+   "zone_unverified": false
+  },
+  {
+   "active": true,
+   "address": "Avenida Doctor Honorio Pueyrredón 1616",
+   "address_unverified": false,
+   "air_usd": null,
+   "ambientes": 2,
+   "antiguedad_years": 0,
+   "area": 50.0,
+   "area_covered": null,
+   "area_semi": null,
+   "area_total": 50.0,
+   "blurb": "USD 120.000\n50 m² tot.\n2 amb.\n1 dorm.\n1 baño\nAvenida Doctor Honorio Pueyrredón 1616\nVilla Crespo, Capital Federal\nViví A estrenar en pleno villa crespo. Sobre Av. Honorio Pueyrredón, en el piso 6 de un edificio moderno de 11 plantas, te espera este 2 ambientes de 55 m² totales pensado para disfrutar la ciudad con luz y comodidad. Al entrar, el living comedor con cocina integrada se conecta directamente con el balcón al frente, ideal para el café de la mañana o relajarse al volver a casa. Para tu",
+   "breakeven_exit_usd_m2": null,
+   "closing_ref_usd": 115320,
+   "cochera": null,
+   "days_seen": 0,
+   "decision": null,
+   "exit_usd_m2": null,
+   "expensas_ars": null,
+   "expensas_text": "",
+   "first_seen": "2026-12-21T20:43:29+00:00",
+   "gone_at": null,
+   "id": "zonaprop:61006957",
+   "max_offer_usd": null,
+   "neto_base_usd": null,
+   "neto_hard_usd": null,
+   "old_price": null,
+   "photo": "https://imgar.zonapropcdn.com/avisos/1/00/61/00/69/57/720x532/2099886074.jpg",
+   "piso": 0,
+   "price": 120000,
+   "price_drops": 0,
+   "price_history": [
+    {
+     "date": "2026-12-21T20:43:29+00:00",
+     "price": 120000
+    }
+   ],
+   "price_source": "card",
+   "reno_usd_m2": 250,
+   "roi_base": null,
+   "roi_hard": null,
+   "score": -3,
+   "seventy_offer_usd": null,
+   "site": "zonaprop",
+   "tags": [
+    "ya hecho",
+    "m² sin verificar",
+    "planta baja"
+   ],
+   "title": "Viví A estrenar en pleno villa crespo. Sobre Av. Honorio Pueyrredón, en el piso 6 de un ed",
+   "url": "https://www.zonaprop.com.ar/propiedades/clasificado/veclapin-venta-departamento-2-ambientes-villa-crespo-a-estrenar-61006957.html",
+   "usd_per_m2": 2400,
+   "vs_median_n": 46,
+   "vs_median_pct": 2,
+   "zone": "Villa Crespo",
    "zone_unverified": false
   }
  ]

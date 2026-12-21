@@ -2597,6 +2597,14 @@
    "price": 140000,
    "url": "https://www.zonaprop.com.ar/propiedades/clasificado/veclapin-departamento-monoambiente-en-venta-en-palermo-60973259.html",
    "zone": "Palermo Hollywood"
+  },
+  "zonaprop:61006957": {
+   "first_seen": "2026-12-21T20:43:29+00:00",
+   "key": "honorio pueyrredon 1616|120000|50|2",
+   "place": "honorio pueyrredon 1616|50|2",
+   "price": 120000,
+   "url": "https://www.zonaprop.com.ar/propiedades/clasificado/veclapin-venta-departamento-2-ambientes-villa-crespo-a-estrenar-61006957.html",
+   "zone": "Villa Crespo"
   }
  },
  "meta": {
