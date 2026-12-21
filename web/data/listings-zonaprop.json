@@ -1,5 +1,5 @@
 {
- "last_change": "2026-12-20T02:24:01+00:00",
+ "last_change": "2026-12-21T02:31:09+00:00",
  "listings": [
   {
    "active": true,
@@ -192,7 +192,7 @@
    "zone": "Barrio Norte"
   },
   {
-   "active": false,
+   "active": true,
    "address": "Tres Arroyos 397",
    "address_unverified": false,
    "air_usd": null,
@@ -206,13 +206,13 @@
    "breakeven_exit_usd_m2": null,
    "closing_ref_usd": 120125,
    "cochera": null,
-   "days_seen": 7,
+   "days_seen": 44,
    "decision": null,
    "exit_usd_m2": null,
    "expensas_ars": 220000,
    "expensas_text": "$ 220.000 Expensas",
    "first_seen": "2026-11-07T18:23:42+00:00",
-   "gone_at": "2026-12-19T20:44:09+00:00",
+   "gone_at": null,
    "id": "zonaprop:52868991",
    "max_offer_usd": null,
    "neto_base_usd": null,
@@ -242,8 +242,8 @@
    "title": "Excelente departamento de 2 ambientes a estrenar en Villa Crespo. Son 53 m2 totales, (44 m",
    "url": "https://www.zonaprop.com.ar/propiedades/clasificado/veclapin-departamento-de-dos-ambientes-al-frente-con-balcon-52868991.html",
    "usd_per_m2": 2358,
-   "vs_median_n": 58,
-   "vs_median_pct": 3,
+   "vs_median_n": 44,
+   "vs_median_pct": 0,
    "zone": "Villa Crespo",
    "zone_unverified": false
   },
@@ -11101,7 +11101,7 @@
    "zone": "Barrio Norte"
   },
   {
-   "active": false,
+   "active": true,
    "address": "FRENCH 2700",
    "address_unverified": false,
    "air_usd": 1125,
@@ -11115,13 +11115,13 @@
    "breakeven_exit_usd_m2": 3457,
    "closing_ref_usd": 133579,
    "cochera": null,
-   "days_seen": 69,
+   "days_seen": 72,
    "decision": "descartar",
    "exit_usd_m2": 2750,
    "expensas_ars": 290000,
    "expensas_text": "$ 290.000 Expensas",
    "first_seen": "2026-10-10T04:06:21+00:00",
-   "gone_at": "2026-12-18T17:16:14+00:00",
+   "gone_at": null,
    "id": "zonaprop:60393807",
    "max_offer_usd": 104095,
    "neto_base_usd": -15067,
@@ -14246,7 +14246,7 @@
    "zone_unverified": false
   },
   {
-   "active": true,
+   "active": false,
    "address": "Padilla 600",
    "address_unverified": false,
    "air_usd": null,
@@ -14266,7 +14266,7 @@
    "expensas_ars": 316000,
    "expensas_text": "$ 316.000 Expensas",
    "first_seen": "2026-11-14T01:15:19+00:00",
-   "gone_at": null,
+   "gone_at": "2026-12-21T02:31:09+00:00",
    "id": "zonaprop:60700361",
    "max_offer_usd": null,
    "neto_base_usd": null,
