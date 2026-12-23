@@ -1,5 +1,5 @@
 {
- "last_change": "2026-12-22T18:32:53+00:00",
+ "last_change": "2026-12-23T01:00:24+00:00",
  "listings": [
   {
    "active": true,
@@ -807,7 +807,7 @@
    "zone_unverified": false
   },
   {
-   "active": false,
+   "active": true,
    "address": "OLLEROS 3587",
    "address_unverified": false,
    "air_usd": null,
@@ -821,13 +821,13 @@
    "breakeven_exit_usd_m2": null,
    "closing_ref_usd": 115320,
    "cochera": null,
-   "days_seen": 5,
+   "days_seen": 46,
    "decision": null,
    "exit_usd_m2": null,
    "expensas_ars": 290000,
    "expensas_text": "$ 290.000 Expensas",
    "first_seen": "2026-11-07T18:23:42+00:00",
-   "gone_at": "2026-12-22T18:32:53+00:00",
+   "gone_at": null,
    "id": "zonaprop:56104506",
    "max_offer_usd": null,
    "neto_base_usd": null,
@@ -858,8 +858,8 @@
    "title": "Departamento en venta en Colegiales, ideal para vivienda o uso profesional. Cuenta con 59 ",
    "url": "https://www.zonaprop.com.ar/propiedades/clasificado/veclapin-duplex-de-59-m-sup2--con-1-dormitorio-y-2-banos-en-56104506.html",
    "usd_per_m2": 2034,
-   "vs_median_n": 17,
-   "vs_median_pct": -5,
+   "vs_median_n": 20,
+   "vs_median_pct": -7,
    "zone": "Chacarita",
    "zone_unverified": false
   },
@@ -5171,7 +5171,7 @@
    "zone": "Recoleta"
   },
   {
-   "active": false,
+   "active": true,
    "address": "Arévalo 1582",
    "address_unverified": false,
    "air_usd": null,
@@ -5185,13 +5185,13 @@
    "breakeven_exit_usd_m2": null,
    "closing_ref_usd": 126852,
    "cochera": null,
-   "days_seen": 51,
+   "days_seen": 65,
    "decision": null,
    "exit_usd_m2": null,
    "expensas_ars": null,
    "expensas_text": "",
    "first_seen": "2026-10-19T17:41:13+00:00",
-   "gone_at": "2026-12-22T18:32:53+00:00",
+   "gone_at": null,
    "id": "zonaprop:59787908",
    "max_offer_usd": null,
    "neto_base_usd": null,
@@ -9001,7 +9001,7 @@
    "zone_unverified": false
   },
   {
-   "active": true,
+   "active": false,
    "address": "Valentin Virasoro al 1900",
    "address_unverified": false,
    "air_usd": null,
@@ -9021,7 +9021,7 @@
    "expensas_ars": null,
    "expensas_text": "",
    "first_seen": "2026-11-07T18:23:42+00:00",
-   "gone_at": null,
+   "gone_at": "2026-12-23T01:00:24+00:00",
    "id": "zonaprop:60267562",
    "max_offer_usd": null,
    "neto_base_usd": null,
@@ -12571,7 +12571,7 @@
    "reno_usd_m2": 375,
    "roi_base": null,
    "roi_hard": null,
-   "score": 0,
+   "score": 1,
    "seventy_offer_usd": null,
    "site": "zonaprop",
    "tags": [
@@ -14247,7 +14247,7 @@
    "zone_unverified": false
   },
   {
-   "active": true,
+   "active": false,
    "address": "Padilla 600",
    "address_unverified": false,
    "air_usd": null,
@@ -14267,7 +14267,7 @@
    "expensas_ars": 316000,
    "expensas_text": "$ 316.000 Expensas",
    "first_seen": "2026-11-14T01:15:19+00:00",
-   "gone_at": null,
+   "gone_at": "2026-12-23T01:00:24+00:00",
    "id": "zonaprop:60700361",
    "max_offer_usd": null,
    "neto_base_usd": null,
@@ -15571,7 +15571,7 @@
    "zone_unverified": false
   },
   {
-   "active": true,
+   "active": false,
    "address": "Avenida Pueyrredón 1655",
    "address_unverified": false,
    "air_usd": 1000,
@@ -15591,7 +15591,7 @@
    "expensas_ars": 300000,
    "expensas_text": "$ 300.000 Expensas",
    "first_seen": "2026-12-22T18:32:53+00:00",
-   "gone_at": null,
+   "gone_at": "2026-12-23T01:00:24+00:00",
    "id": "zonaprop:60897148",
    "max_offer_usd": 98668,
    "neto_base_usd": -14469,
@@ -15912,7 +15912,7 @@
    "zone_unverified": false
   },
   {
-   "active": false,
+   "active": true,
    "address": "Loyola 1500",
    "address_unverified": false,
    "air_usd": null,
@@ -15926,13 +15926,13 @@
    "breakeven_exit_usd_m2": null,
    "closing_ref_usd": 134060,
    "cochera": true,
-   "days_seen": 5,
+   "days_seen": 7,
    "decision": null,
    "exit_usd_m2": null,
    "expensas_ars": 250000,
    "expensas_text": "$ 250.000 Expensas",
    "first_seen": "2026-12-16T20:46:59+00:00",
-   "gone_at": "2026-12-22T18:32:53+00:00",
+   "gone_at": null,
    "id": "zonaprop:60970201",
    "max_offer_usd": null,
    "neto_base_usd": null,
@@ -15978,7 +15978,7 @@
    "area_covered": null,
    "area_semi": null,
    "area_total": 67.0,
-   "blurb": "USD 125.000\n$ 180.000 Expensas\n67 m² tot.\n3 amb.\n2 dorm.\n1 baño\nAmenabar al 2200\nBelgrano, Capital Federal\nLuminoso departamento de 3 ambientes en venta sobre calle Amenábar, en el corazón de Belgrano, a 1 cuadra de Plaza Noruega y a pasos de Av. Cabo y de la estación Juramento del subte (Línea D). Una ubicación buscada por su equilibrio entre entorno residencial arbolado, cercanía a plazas y rápida conexión con toda la ciudad. Su gran diferencial es el amplio balcón corrido semicubierto con ale",
+   "blurb": "USD 125.000\n$ 180.000 Expensas\n67 m² tot.\n3 amb.\n2 dorm.\n1 baño\nAmenabar al 2200\nBelgrano, Capital Federal\nÚltimo piso por escalera!! Luminoso departamento de 3 ambientes en venta sobre calle Amenábar, en el corazón de Belgrano, a 1 cuadra de Plaza Noruega y a pasos de Av. Cabo y de la estación Juramento del subte (Línea D). Una ubicación buscada por su equilibrio entre entorno residencial arbolado, cercanía a plazas y rápida conexión con toda la ciudad. Su gran diferencial es el amplio balcón c",
    "breakeven_exit_usd_m2": 2857,
    "closing_ref_usd": 120125,
    "cochera": null,
@@ -16016,7 +16016,7 @@
     "metro muy barato",
     "aire amplio"
    ],
-   "title": "Luminoso departamento de 3 ambientes en venta sobre calle Amenábar, en el corazón de Belgr",
+   "title": "Último piso por escalera!! Luminoso departamento de 3 ambientes en venta sobre calle Amená",
    "url": "https://www.zonaprop.com.ar/propiedades/clasificado/veclapin-venta-departamento-3-ambientes-en-belgrano-piso-alto-60971812.html",
    "usd_per_m2": 1866,
    "vs_median_n": 26,
