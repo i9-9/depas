@@ -2542,6 +2542,14 @@
    "url": "https://www.zonaprop.com.ar/propiedades/clasificado/veclapin-venta-dpto-3-amb-con-balcon-en-belgrano-60892151.html",
    "zone": "Belgrano"
   },
+  "zonaprop:60895946": {
+   "first_seen": "2026-12-23T18:26:28+00:00",
+   "key": "vera 900|139000|55|2",
+   "place": "vera 900|55|2",
+   "price": 139000,
+   "url": "https://www.zonaprop.com.ar/propiedades/clasificado/veclapin-venta-2-ambientes-luminoso-9-piso-en-villa-crespo-60895946.html",
+   "zone": "Villa Crespo"
+  },
   "zonaprop:60897148": {
    "first_seen": "2026-12-22T18:32:53+00:00",
    "key": "pueyrredon 1655|132000|56|3",
@@ -2613,6 +2621,14 @@
    "price": 140000,
    "url": "https://www.zonaprop.com.ar/propiedades/clasificado/veclapin-departamento-monoambiente-en-venta-en-palermo-60973259.html",
    "zone": "Palermo Hollywood"
+  },
+  "zonaprop:60999923": {
+   "first_seen": "2026-12-23T18:26:28+00:00",
+   "key": "zabala 3700|136900|52|2",
+   "place": "zabala 3700|50|2",
+   "price": 136900,
+   "url": "https://www.zonaprop.com.ar/propiedades/clasificado/veclapin-dep-2-ambientes-4-piso-dep-13-c-balcon-colegiales-60999923.html",
+   "zone": "Chacarita"
   },
   "zonaprop:61006957": {
    "first_seen": "2026-12-21T20:43:29+00:00",
