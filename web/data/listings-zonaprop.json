@@ -1,5 +1,5 @@
 {
- "last_change": "2026-12-23T18:26:28+00:00",
+ "last_change": "2026-12-24T00:51:05+00:00",
  "listings": [
   {
    "active": true,
@@ -851,7 +851,7 @@
    "reno_usd_m2": 375,
    "roi_base": null,
    "roi_hard": null,
-   "score": 1,
+   "score": 0,
    "seventy_offer_usd": null,
    "site": "zonaprop",
    "tags": [
@@ -1816,12 +1816,12 @@
    "reno_usd_m2": 375,
    "roi_base": null,
    "roi_hard": null,
-   "score": 1,
+   "score": 0,
    "seventy_offer_usd": null,
    "site": "zonaprop",
    "tags": [
     "m² sin verificar",
-    "metro muy barato",
+    "metro barato",
     "expensas altas"
    ],
    "title": "3 amplios ambientes con muy buena luminosidad Y estado balcon frances en el living Y habit",
@@ -5173,7 +5173,7 @@
    "zone": "Recoleta"
   },
   {
-   "active": false,
+   "active": true,
    "address": "Arévalo 1582",
    "address_unverified": false,
    "air_usd": null,
@@ -5187,13 +5187,13 @@
    "breakeven_exit_usd_m2": null,
    "closing_ref_usd": 126852,
    "cochera": null,
-   "days_seen": 65,
+   "days_seen": 66,
    "decision": null,
    "exit_usd_m2": null,
    "expensas_ars": null,
    "expensas_text": "",
    "first_seen": "2026-10-19T17:41:13+00:00",
-   "gone_at": "2026-12-23T18:26:28+00:00",
+   "gone_at": null,
    "id": "zonaprop:59787908",
    "max_offer_usd": null,
    "neto_base_usd": null,
@@ -5213,18 +5213,19 @@
    "reno_usd_m2": 375,
    "roi_base": null,
    "roi_hard": null,
-   "score": -1,
+   "score": 1,
    "seventy_offer_usd": null,
    "site": "zonaprop",
    "tags": [
     "m² sin verificar",
-    "sobre presupuesto"
+    "sobre presupuesto",
+    "metro muy barato"
    ],
    "title": "Depto de 3 Ambientes. 1° por escalera. Al frente con Balcón Corrido. Sin expensas. Buen es",
    "url": "https://www.zonaprop.com.ar/propiedades/clasificado/veclapin-depto-3-amb-en-1-por-escalera-al-frente-bcon-59787908.html",
    "usd_per_m2": 2062,
    "vs_median_n": 8,
-   "vs_median_pct": -16,
+   "vs_median_pct": -18,
    "zone": "Palermo Hollywood",
    "zone_unverified": false
   },
@@ -12574,7 +12575,7 @@
    "reno_usd_m2": 375,
    "roi_base": null,
    "roi_hard": null,
-   "score": 1,
+   "score": 0,
    "seventy_offer_usd": null,
    "site": "zonaprop",
    "tags": [
@@ -13714,12 +13715,11 @@
    "reno_usd_m2": 375,
    "roi_base": null,
    "roi_hard": null,
-   "score": 1,
+   "score": 0,
    "seventy_offer_usd": null,
    "site": "zonaprop",
    "tags": [
-    "m² sin verificar",
-    "metro barato"
+    "m² sin verificar"
    ],
    "title": "Departamento de 3 ambientes al frente, con excelente distribución, ambientes luminosos y b",
    "url": "https://www.zonaprop.com.ar/propiedades/clasificado/veclapin-venta-departamento-3-ambientes-chacarita-60634336.html",
@@ -15038,7 +15038,7 @@
    "reno_usd_m2": 250,
    "roi_base": null,
    "roi_hard": null,
-   "score": -2,
+   "score": -3,
    "seventy_offer_usd": null,
    "site": "zonaprop",
    "tags": [
@@ -15046,7 +15046,7 @@
     "incluye cochera",
     "m² sin verificar",
     "sobre presupuesto",
-    "metro muy barato"
+    "metro barato"
    ],
    "title": "Venta de departamento de 2 ambientes con balcón terraza a estrenarAmplitud, calidad y una ",
    "url": "https://www.zonaprop.com.ar/propiedades/clasificado/veclapin-venta-departamento-de-2-ambientes-balcon-terraza-en-60817004.html",
@@ -16142,7 +16142,7 @@
    "zone_unverified": false
   },
   {
-   "active": true,
+   "active": false,
    "address": "Zabala 3700",
    "address_unverified": false,
    "air_usd": null,
@@ -16162,7 +16162,7 @@
    "expensas_ars": 150000,
    "expensas_text": "$ 150.000 Expensas",
    "first_seen": "2026-12-23T18:26:28+00:00",
-   "gone_at": null,
+   "gone_at": "2026-12-24T00:51:05+00:00",
    "id": "zonaprop:60999923",
    "max_offer_usd": null,
    "neto_base_usd": null,
