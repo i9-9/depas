@@ -1,5 +1,5 @@
 {
- "last_change": "2026-12-24T00:51:05+00:00",
+ "last_change": "2026-12-25T00:45:00+00:00",
  "listings": [
   {
    "active": true,
@@ -4595,6 +4595,62 @@
   },
   {
    "active": true,
+   "address": "Uruguay  al 1200",
+   "address_unverified": false,
+   "air_usd": 23875,
+   "ambientes": 2,
+   "antiguedad_years": null,
+   "area": 69.0,
+   "area_covered": null,
+   "area_semi": null,
+   "area_total": 69.0,
+   "blurb": "USD 140.000\n6%\n69 m² tot.\n2 amb.\n1 dorm.\n1 baño\nUruguay  al 1200\nBarrio Norte, Capital Federal\nExcelente departamento de 2 ambientes desarrollado en dúplex, con una distribución funcional y ambientes amplios. En la planta principal cuenta con un cómodo living-comedor con pisos de madera, cocina integrada con barra desayunadora, toilette de recepción y balcón con vista al pulmón de manzana, que aporta tranquilidad y muy buena luz natural. En la planta alta se encuentra el dormitorio, al que se ac",
+   "breakeven_exit_usd_m2": 3035,
+   "closing_ref_usd": 134540,
+   "cochera": null,
+   "days_seen": 0,
+   "decision": "descartar",
+   "exit_usd_m2": 2750,
+   "expensas_ars": null,
+   "expensas_text": "",
+   "first_seen": "2026-12-25T00:45:00+00:00",
+   "gone_at": null,
+   "id": "zonaprop:59673922",
+   "max_offer_usd": 123573,
+   "neto_base_usd": 7388,
+   "neto_hard_usd": -17741,
+   "old_price": null,
+   "photo": "https://imgar.zonapropcdn.com/avisos/1/00/59/67/39/22/720x532/2066936197.jpg",
+   "piso": null,
+   "price": 140000,
+   "price_drops": 0,
+   "price_history": [
+    {
+     "date": "2026-12-25T00:45:00+00:00",
+     "price": 140000
+    }
+   ],
+   "price_source": "card",
+   "reno_usd_m2": 375,
+   "roi_base": 0.0427,
+   "roi_hard": -0.0938,
+   "score": -2,
+   "seventy_offer_usd": 106950,
+   "site": "zonaprop",
+   "tags": [
+    "m² sin verificar",
+    "sobre presupuesto"
+   ],
+   "title": "Excelente departamento de 2 ambientes desarrollado en dúplex, con una distribución funcion",
+   "url": "https://www.zonaprop.com.ar/propiedades/clasificado/veclapin-venta-departamento-2-ambientes-duplex-59673922.html",
+   "usd_per_m2": 2029,
+   "vs_median_n": null,
+   "vs_median_pct": null,
+   "zone": "Barrio Norte",
+   "zone_unverified": false
+  },
+  {
+   "active": true,
    "address": "Malabia al 1100",
    "address_unverified": false,
    "air_usd": null,
@@ -5173,7 +5229,7 @@
    "zone": "Recoleta"
   },
   {
-   "active": true,
+   "active": false,
    "address": "Arévalo 1582",
    "address_unverified": false,
    "air_usd": null,
@@ -5193,7 +5249,7 @@
    "expensas_ars": null,
    "expensas_text": "",
    "first_seen": "2026-10-19T17:41:13+00:00",
-   "gone_at": null,
+   "gone_at": "2026-12-25T00:45:00+00:00",
    "id": "zonaprop:59787908",
    "max_offer_usd": null,
    "neto_base_usd": null,
@@ -6962,7 +7018,7 @@
    "zone": ""
   },
   {
-   "active": true,
+   "active": false,
    "address": "Blanco Encalada 2400",
    "address_unverified": false,
    "air_usd": 45500,
@@ -6982,7 +7038,7 @@
    "expensas_ars": 220000,
    "expensas_text": "$ 220.000 Expensas",
    "first_seen": "2026-10-23T20:47:33+00:00",
-   "gone_at": null,
+   "gone_at": "2026-12-25T00:45:00+00:00",
    "id": "zonaprop:60067734",
    "max_offer_usd": 138885,
    "neto_base_usd": 27643,
@@ -9518,7 +9574,7 @@
    "zone": ""
   },
   {
-   "active": true,
+   "active": false,
    "address": "Moldes 2300",
    "address_unverified": false,
    "air_usd": 43350,
@@ -9538,7 +9594,7 @@
    "expensas_ars": 290000,
    "expensas_text": "$ 290.000 Expensas",
    "first_seen": "2026-10-23T20:47:33+00:00",
-   "gone_at": null,
+   "gone_at": "2026-12-25T00:45:00+00:00",
    "id": "zonaprop:60291284",
    "max_offer_usd": 139565,
    "neto_base_usd": 26375,
@@ -15576,7 +15632,7 @@
    "zone_unverified": false
   },
   {
-   "active": true,
+   "active": false,
    "address": "Vera 900",
    "address_unverified": false,
    "air_usd": null,
@@ -15596,7 +15652,7 @@
    "expensas_ars": null,
    "expensas_text": "",
    "first_seen": "2026-12-23T18:26:28+00:00",
-   "gone_at": null,
+   "gone_at": "2026-12-25T00:45:00+00:00",
    "id": "zonaprop:60895946",
    "max_offer_usd": null,
    "neto_base_usd": null,
