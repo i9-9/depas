@@ -1,5 +1,5 @@
 {
- "last_change": "2026-12-26T00:30:11+00:00",
+ "last_change": "2026-12-26T17:23:32+00:00",
  "listings": [
   {
    "active": true,
@@ -747,7 +747,7 @@
    "zone": "Barrio Norte"
   },
   {
-   "active": true,
+   "active": false,
    "address": "CAMARGO 400",
    "address_unverified": false,
    "air_usd": null,
@@ -767,7 +767,7 @@
    "expensas_ars": 225000,
    "expensas_text": "$ 225.000 Expensas",
    "first_seen": "2026-11-07T21:20:29+00:00",
-   "gone_at": null,
+   "gone_at": "2026-12-26T17:23:32+00:00",
    "id": "zonaprop:55933509",
    "max_offer_usd": null,
    "neto_base_usd": null,
@@ -12067,7 +12067,7 @@
    "zone_unverified": false
   },
   {
-   "active": true,
+   "active": false,
    "address": "Superí 2400",
    "address_unverified": false,
    "air_usd": 51450,
@@ -12087,7 +12087,7 @@
    "expensas_ars": 195000,
    "expensas_text": "$ 195.000 Expensas",
    "first_seen": "2026-10-23T20:47:33+00:00",
-   "gone_at": null,
+   "gone_at": "2026-12-26T17:23:32+00:00",
    "id": "zonaprop:60478037",
    "max_offer_usd": 134351,
    "neto_base_usd": 34630,
@@ -12873,7 +12873,7 @@
    "zone_unverified": false
   },
   {
-   "active": true,
+   "active": false,
    "address": "Franklin Roosevelt 2700",
    "address_unverified": false,
    "air_usd": 18250,
@@ -12893,7 +12893,7 @@
    "expensas_ars": 287000,
    "expensas_text": "$ 287.000 Expensas",
    "first_seen": "2026-10-27T16:56:14+00:00",
-   "gone_at": null,
+   "gone_at": "2026-12-26T17:23:32+00:00",
    "id": "zonaprop:60541751",
    "max_offer_usd": 115176,
    "neto_base_usd": 1982,
@@ -15064,7 +15064,7 @@
    "area_covered": null,
    "area_semi": null,
    "area_total": 70.0,
-   "blurb": "USD 139.900\n70 m² tot.\n2 amb.\n1 dorm.\n1 baño\nSerrano al 800\nVilla Crespo, Capital Federal\nVenta de departamento de 2 ambientes con balcón terraza a estrenarAmplitud, calidad y una ubicación ideal para renta en Villa Crespo. Edificio con departamentos de 1 y 2 ambientes con generosas dimensiones, excelente calidad constructiva y mucho espacio de guardado. Monoambientes fácilmente divisibles y unidades de dos ambientes con tres placares. Las unidades al frente son muy luminosas, con orientación no",
+   "blurb": "USD 139.900\n70 m² tot.\n2 amb.\n1 dorm.\n1 baño\nSerrano al 800\nVilla Crespo, Capital Federal\nVenta de departamento de 2 ambientes con balcón terraza a estrenarAmplitud, calidad y una ubicación ideal para renta en Villa Crespo. Posesión inmediata. Edificio con departamentos de 1 y 2 ambientes con generosas dimensiones, excelente calidad constructiva y mucho espacio de guardado. Monoambientes fácilmente divisibles y unidades de dos ambientes con tres placares. Las unidades al frente son muy luminosas",
    "breakeven_exit_usd_m2": null,
    "closing_ref_usd": 134444,
    "cochera": true,
@@ -15284,7 +15284,7 @@
    "zone_unverified": false
   },
   {
-   "active": true,
+   "active": false,
    "address": "Serrano al 800",
    "address_unverified": false,
    "air_usd": null,
@@ -15304,7 +15304,7 @@
    "expensas_ars": null,
    "expensas_text": "",
    "first_seen": "2026-12-01T00:35:06+00:00",
-   "gone_at": null,
+   "gone_at": "2026-12-26T17:23:32+00:00",
    "id": "zonaprop:60834389",
    "max_offer_usd": null,
    "neto_base_usd": null,
@@ -16029,7 +16029,7 @@
    "zone_unverified": false
   },
   {
-   "active": true,
+   "active": false,
    "address": "Loyola 1500",
    "address_unverified": false,
    "air_usd": null,
@@ -16049,7 +16049,7 @@
    "expensas_ars": 250000,
    "expensas_text": "$ 250.000 Expensas",
    "first_seen": "2026-12-16T20:46:59+00:00",
-   "gone_at": null,
+   "gone_at": "2026-12-26T17:23:32+00:00",
    "id": "zonaprop:60970201",
    "max_offer_usd": null,
    "neto_base_usd": null,
@@ -16365,6 +16365,62 @@
    "vs_median_n": 45,
    "vs_median_pct": -29,
    "zone": "Villa Crespo",
+   "zone_unverified": false
+  },
+  {
+   "active": true,
+   "address": "Amenabar al 600",
+   "address_unverified": false,
+   "air_usd": null,
+   "ambientes": 1,
+   "antiguedad_years": null,
+   "area": 57.0,
+   "area_covered": null,
+   "area_semi": null,
+   "area_total": 57.0,
+   "blurb": "USD 128.000\n$ 120.000 Expensas\n57 m² tot.\n1 amb.\n1 baño\nAmenabar al 600\nColegiales, Capital Federal\nVenta de monoambiente con balc&amp;#211;N Y patio piso altodescubra este luminoso departamento en el noveno piso de un edificio ubicado en el vibrante barrio de Colegiales. Este monoambiente, pr&amp;#225;cticamente ambiente y medio, ofrece un dise&amp;#241;o moderno con aberturas de aluminio negro que maximizan la entrada de luz natural. El espacio incluye un placard con interiores terminados, un ",
+   "breakeven_exit_usd_m2": null,
+   "closing_ref_usd": 123008,
+   "cochera": null,
+   "days_seen": 0,
+   "decision": null,
+   "exit_usd_m2": null,
+   "expensas_ars": 120000,
+   "expensas_text": "$ 120.000 Expensas",
+   "first_seen": "2026-12-26T17:23:32+00:00",
+   "gone_at": null,
+   "id": "zonaprop:61036445",
+   "max_offer_usd": null,
+   "neto_base_usd": null,
+   "neto_hard_usd": null,
+   "old_price": null,
+   "photo": "https://imgar.zonapropcdn.com/avisos/1/00/61/03/64/45/720x532/2100757639.jpg",
+   "piso": null,
+   "price": 128000,
+   "price_drops": 0,
+   "price_history": [
+    {
+     "date": "2026-12-26T17:23:32+00:00",
+     "price": 128000
+    }
+   ],
+   "price_source": "card",
+   "reno_usd_m2": 375,
+   "roi_base": null,
+   "roi_hard": null,
+   "score": -1,
+   "seventy_offer_usd": null,
+   "site": "zonaprop",
+   "tags": [
+    "m² sin verificar",
+    "sobre presupuesto"
+   ],
+   "title": "Venta de monoambiente con balc&amp;#211;N Y patio piso altodescubra este luminoso departam",
+   "url": "https://www.zonaprop.com.ar/propiedades/clasificado/veclapin-venta-departamento-monoambiente-balcon-colegiales-61036445.html",
+   "usd_per_m2": 2246,
+   "vs_median_n": 12,
+   "vs_median_pct": 0,
+   "zone": "Colegiales",
    "zone_unverified": false
   }
  ]

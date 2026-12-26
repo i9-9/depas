@@ -2653,6 +2653,14 @@
    "price": 134500,
    "url": "https://www.zonaprop.com.ar/propiedades/clasificado/veclapin--al-frente-con-balcon-corrido-super-luminoso-61018604.html",
    "zone": "Villa Crespo"
+  },
+  "zonaprop:61036445": {
+   "first_seen": "2026-12-26T17:23:32+00:00",
+   "key": "amenabar 600|128000|57|1",
+   "place": "amenabar 600|55|1",
+   "price": 128000,
+   "url": "https://www.zonaprop.com.ar/propiedades/clasificado/veclapin-venta-departamento-monoambiente-balcon-colegiales-61036445.html",
+   "zone": "Colegiales"
   }
  },
  "meta": {
