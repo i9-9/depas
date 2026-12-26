@@ -1,5 +1,5 @@
 {
- "last_change": "2026-12-25T18:15:17+00:00",
+ "last_change": "2026-12-26T00:30:11+00:00",
  "listings": [
   {
    "active": true,
@@ -4594,7 +4594,7 @@
    "zone_unverified": false
   },
   {
-   "active": false,
+   "active": true,
    "address": "Uruguay  al 1200",
    "address_unverified": false,
    "air_usd": 23875,
@@ -4608,13 +4608,13 @@
    "breakeven_exit_usd_m2": 3035,
    "closing_ref_usd": 134540,
    "cochera": null,
-   "days_seen": 0,
+   "days_seen": 1,
    "decision": "descartar",
    "exit_usd_m2": 2750,
    "expensas_ars": null,
    "expensas_text": "",
    "first_seen": "2026-12-25T00:45:00+00:00",
-   "gone_at": "2026-12-25T18:15:17+00:00",
+   "gone_at": null,
    "id": "zonaprop:59673922",
    "max_offer_usd": 123573,
    "neto_base_usd": 7388,
@@ -5229,7 +5229,7 @@
    "zone": "Recoleta"
   },
   {
-   "active": true,
+   "active": false,
    "address": "Arévalo 1582",
    "address_unverified": false,
    "air_usd": null,
@@ -5249,7 +5249,7 @@
    "expensas_ars": null,
    "expensas_text": "",
    "first_seen": "2026-10-19T17:41:13+00:00",
-   "gone_at": null,
+   "gone_at": "2026-12-26T00:30:11+00:00",
    "id": "zonaprop:59787908",
    "max_offer_usd": null,
    "neto_base_usd": null,
