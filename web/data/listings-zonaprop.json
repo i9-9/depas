@@ -1,5 +1,5 @@
 {
- "last_change": "2026-12-26T17:23:32+00:00",
+ "last_change": "2026-12-26T21:23:36+00:00",
  "listings": [
   {
    "active": true,
@@ -747,7 +747,7 @@
    "zone": "Barrio Norte"
   },
   {
-   "active": false,
+   "active": true,
    "address": "CAMARGO 400",
    "address_unverified": false,
    "air_usd": null,
@@ -761,13 +761,13 @@
    "breakeven_exit_usd_m2": null,
    "closing_ref_usd": 120125,
    "cochera": null,
-   "days_seen": 14,
+   "days_seen": 49,
    "decision": null,
    "exit_usd_m2": null,
    "expensas_ars": 225000,
    "expensas_text": "$ 225.000 Expensas",
    "first_seen": "2026-11-07T21:20:29+00:00",
-   "gone_at": "2026-12-26T17:23:32+00:00",
+   "gone_at": null,
    "id": "zonaprop:55933509",
    "max_offer_usd": null,
    "neto_base_usd": null,
@@ -802,7 +802,7 @@
    "url": "https://www.zonaprop.com.ar/propiedades/clasificado/veclapin-departamento-de-3-ambientes-en-venta-en-villa-crespo-55933509.html",
    "usd_per_m2": 2083,
    "vs_median_n": 45,
-   "vs_median_pct": -12,
+   "vs_median_pct": -9,
    "zone": "Villa Crespo",
    "zone_unverified": false
   },
@@ -4093,7 +4093,7 @@
    "neto_base_usd": 32711,
    "neto_hard_usd": 9843,
    "old_price": null,
-   "photo": "https://imgar.zonapropcdn.com/avisos/1/00/59/58/44/79/720x532/2089530546.jpg",
+   "photo": "https://imgar.zonapropcdn.com/avisos/1/00/59/58/44/79/720x532/2100780473.jpg",
    "piso": null,
    "price": 120000,
    "price_drops": 0,
@@ -5229,7 +5229,7 @@
    "zone": "Recoleta"
   },
   {
-   "active": false,
+   "active": true,
    "address": "Arévalo 1582",
    "address_unverified": false,
    "air_usd": null,
@@ -5243,13 +5243,13 @@
    "breakeven_exit_usd_m2": null,
    "closing_ref_usd": 126852,
    "cochera": null,
-   "days_seen": 67,
+   "days_seen": 68,
    "decision": null,
    "exit_usd_m2": null,
    "expensas_ars": null,
    "expensas_text": "",
    "first_seen": "2026-10-19T17:41:13+00:00",
-   "gone_at": "2026-12-26T00:30:11+00:00",
+   "gone_at": null,
    "id": "zonaprop:59787908",
    "max_offer_usd": null,
    "neto_base_usd": null,
