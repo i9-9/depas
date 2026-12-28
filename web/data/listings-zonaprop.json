@@ -1,5 +1,5 @@
 {
- "last_change": "2026-12-27T17:55:05+00:00",
+ "last_change": "2026-12-28T00:21:28+00:00",
  "listings": [
   {
    "active": true,
@@ -4594,7 +4594,7 @@
    "zone_unverified": false
   },
   {
-   "active": true,
+   "active": false,
    "address": "Uruguay  al 1200",
    "address_unverified": false,
    "air_usd": 23875,
@@ -4614,7 +4614,7 @@
    "expensas_ars": null,
    "expensas_text": "",
    "first_seen": "2026-12-25T00:45:00+00:00",
-   "gone_at": null,
+   "gone_at": "2026-12-28T00:21:28+00:00",
    "id": "zonaprop:59673922",
    "max_offer_usd": 123573,
    "neto_base_usd": 7388,
@@ -5229,7 +5229,7 @@
    "zone": "Recoleta"
   },
   {
-   "active": false,
+   "active": true,
    "address": "Arévalo 1582",
    "address_unverified": false,
    "air_usd": null,
@@ -5243,13 +5243,13 @@
    "breakeven_exit_usd_m2": null,
    "closing_ref_usd": 126852,
    "cochera": null,
-   "days_seen": 68,
+   "days_seen": 70,
    "decision": null,
    "exit_usd_m2": null,
    "expensas_ars": null,
    "expensas_text": "",
    "first_seen": "2026-10-19T17:41:13+00:00",
-   "gone_at": "2026-12-27T17:55:05+00:00",
+   "gone_at": null,
    "id": "zonaprop:59787908",
    "max_offer_usd": null,
    "neto_base_usd": null,
@@ -14307,7 +14307,7 @@
    "zone_unverified": false
   },
   {
-   "active": true,
+   "active": false,
    "address": "Padilla 600",
    "address_unverified": false,
    "air_usd": null,
@@ -14327,7 +14327,7 @@
    "expensas_ars": 316000,
    "expensas_text": "$ 316.000 Expensas",
    "first_seen": "2026-11-14T01:15:19+00:00",
-   "gone_at": null,
+   "gone_at": "2026-12-28T00:21:28+00:00",
    "id": "zonaprop:60700361",
    "max_offer_usd": null,
    "neto_base_usd": null,
@@ -15688,7 +15688,7 @@
    "zone_unverified": false
   },
   {
-   "active": false,
+   "active": true,
    "address": "Avenida Pueyrredón 1655",
    "address_unverified": false,
    "air_usd": 1000,
@@ -15702,13 +15702,13 @@
    "breakeven_exit_usd_m2": 3462,
    "closing_ref_usd": 126852,
    "cochera": null,
-   "days_seen": 0,
+   "days_seen": 6,
    "decision": "descartar",
    "exit_usd_m2": 2750,
    "expensas_ars": 300000,
    "expensas_text": "$ 300.000 Expensas",
    "first_seen": "2026-12-22T18:32:53+00:00",
-   "gone_at": "2026-12-23T01:00:24+00:00",
+   "gone_at": null,
    "id": "zonaprop:60897148",
    "max_offer_usd": 98668,
    "neto_base_usd": -14469,
