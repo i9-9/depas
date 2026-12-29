@@ -1,5 +1,5 @@
 {
- "last_change": "2026-12-28T22:03:26+00:00",
+ "last_change": "2026-12-29T05:22:44+00:00",
  "listings": {
   "cabaprop:67081334a028f98394752776": {
    "first_seen": "2026-11-22T19:03:21+00:00"
@@ -214,17 +214,26 @@
   "cabaprop:6b2898a14b5a4607560615ff": {
    "first_seen": "2026-12-22T02:52:21+00:00"
   },
+  "cabaprop:6b2b4028aca7f168640f8bb3": {
+   "first_seen": "2026-12-29T05:22:44+00:00"
+  },
   "cabaprop:6b2b435daca7f168640f8dc5": {
    "first_seen": "2026-12-23T18:26:28+00:00"
   },
   "cabaprop:6b2b44da6e7bd10c0f058870": {
    "first_seen": "2026-12-23T18:26:28+00:00"
   },
+  "cabaprop:6b2b44db6e7bd10c0f058871": {
+   "first_seen": "2026-12-29T05:22:44+00:00"
+  },
   "cabaprop:6b2de1be018d3b6abb0891ce": {
    "first_seen": "2026-12-25T18:15:17+00:00"
   },
   "cabaprop:6b3084b6018d3b6abb08921f": {
    "first_seen": "2026-12-27T17:55:05+00:00"
+  },
+  "cabaprop:6b3327cf018d3b6abb0892b4": {
+   "first_seen": "2026-12-29T05:22:44+00:00"
   },
   "zonaprop:44188047": {
    "first_seen": "2026-11-17T17:41:59+00:00"
