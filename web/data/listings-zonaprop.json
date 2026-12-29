@@ -1,5 +1,5 @@
 {
- "last_change": "2026-12-28T22:03:26+00:00",
+ "last_change": "2026-12-29T19:21:52+00:00",
  "listings": [
   {
    "active": true,
@@ -1562,7 +1562,7 @@
    "zone_unverified": false
   },
   {
-   "active": true,
+   "active": false,
    "address": "Conde 900",
    "address_unverified": false,
    "air_usd": null,
@@ -1582,7 +1582,7 @@
    "expensas_ars": 140000,
    "expensas_text": "$ 140.000 Expensas",
    "first_seen": "2026-11-07T18:23:42+00:00",
-   "gone_at": null,
+   "gone_at": "2026-12-29T19:21:52+00:00",
    "id": "zonaprop:57810161",
    "max_offer_usd": null,
    "neto_base_usd": null,
@@ -1816,12 +1816,12 @@
    "reno_usd_m2": 375,
    "roi_base": null,
    "roi_hard": null,
-   "score": 1,
+   "score": 0,
    "seventy_offer_usd": null,
    "site": "zonaprop",
    "tags": [
     "m² sin verificar",
-    "metro muy barato",
+    "metro barato",
     "expensas altas"
    ],
    "title": "3 amplios ambientes con muy buena luminosidad Y estado balcon frances en el living Y habit",
@@ -4594,7 +4594,7 @@
    "zone_unverified": false
   },
   {
-   "active": true,
+   "active": false,
    "address": "Uruguay  al 1200",
    "address_unverified": false,
    "air_usd": 23875,
@@ -4614,7 +4614,7 @@
    "expensas_ars": null,
    "expensas_text": "",
    "first_seen": "2026-12-25T00:45:00+00:00",
-   "gone_at": null,
+   "gone_at": "2026-12-29T19:21:52+00:00",
    "id": "zonaprop:59673922",
    "max_offer_usd": 123573,
    "neto_base_usd": 7388,
@@ -11841,7 +11841,7 @@
    "zone_unverified": false
   },
   {
-   "active": true,
+   "active": false,
    "address": "Avenida Corrientes 5171",
    "address_unverified": false,
    "air_usd": null,
@@ -11861,7 +11861,7 @@
    "expensas_ars": 210000,
    "expensas_text": "$ 210.000 Expensas",
    "first_seen": "2026-11-07T18:23:42+00:00",
-   "gone_at": null,
+   "gone_at": "2026-12-29T19:21:52+00:00",
    "id": "zonaprop:60468856",
    "max_offer_usd": null,
    "neto_base_usd": null,
@@ -15094,7 +15094,7 @@
    "reno_usd_m2": 250,
    "roi_base": null,
    "roi_hard": null,
-   "score": -2,
+   "score": -3,
    "seventy_offer_usd": null,
    "site": "zonaprop",
    "tags": [
@@ -15102,7 +15102,7 @@
     "incluye cochera",
     "m² sin verificar",
     "sobre presupuesto",
-    "metro muy barato"
+    "metro barato"
    ],
    "title": "Venta de departamento de 2 ambientes con balcón terraza a estrenarAmplitud, calidad y una ",
    "url": "https://www.zonaprop.com.ar/propiedades/clasificado/veclapin-venta-departamento-de-2-ambientes-balcon-terraza-en-60817004.html",
@@ -15688,7 +15688,7 @@
    "zone_unverified": false
   },
   {
-   "active": false,
+   "active": true,
    "address": "Avenida Pueyrredón 1655",
    "address_unverified": false,
    "air_usd": 1000,
@@ -15702,13 +15702,13 @@
    "breakeven_exit_usd_m2": 3462,
    "closing_ref_usd": 126852,
    "cochera": null,
-   "days_seen": 6,
+   "days_seen": 7,
    "decision": "descartar",
    "exit_usd_m2": 2750,
    "expensas_ars": 300000,
    "expensas_text": "$ 300.000 Expensas",
    "first_seen": "2026-12-22T18:32:53+00:00",
-   "gone_at": "2026-12-28T22:03:26+00:00",
+   "gone_at": null,
    "id": "zonaprop:60897148",
    "max_offer_usd": 98668,
    "neto_base_usd": -14469,
