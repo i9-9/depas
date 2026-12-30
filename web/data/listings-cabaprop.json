@@ -1,5 +1,5 @@
 {
- "last_change": "2026-12-29T19:21:52+00:00",
+ "last_change": "2026-12-30T23:38:14+00:00",
  "listings": [
   {
    "active": false,
@@ -1002,7 +1002,7 @@
    "zone_unverified": false
   },
   {
-   "active": true,
+   "active": false,
    "address": "Avenida Corrientes 5100",
    "address_unverified": false,
    "air_usd": null,
@@ -1022,7 +1022,7 @@
    "expensas_ars": 200000,
    "expensas_text": "$ 200.000 expensas",
    "first_seen": "2026-12-03T13:52:37+00:00",
-   "gone_at": null,
+   "gone_at": "2026-12-30T23:38:14+00:00",
    "id": "cabaprop:6b101e58fd37fe5f00034fa2",
    "max_offer_usd": null,
    "neto_base_usd": null,

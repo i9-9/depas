@@ -650,6 +650,14 @@
    "url": "https://www.zonaprop.com.ar/propiedades/clasificado/veclapin-semi-piso-de-un-dormitorio-en-venta-en-villa-crespo.-59411776.html",
    "zone": "Villa Crespo"
   },
+  "zonaprop:59425255": {
+   "first_seen": "2026-12-30T23:38:14+00:00",
+   "key": "amenabar 1000|138900|54|2",
+   "place": "amenabar 1000|55|2",
+   "price": 138900,
+   "url": "https://www.zonaprop.com.ar/propiedades/clasificado/veclapin-departamento-2-ambientes-con-balcon-en-colegiales-59425255.html",
+   "zone": "Colegiales"
+  },
   "zonaprop:59450011": {
    "first_seen": "2026-11-07T18:23:42+00:00",
    "key": "roseti 720|139900|65|2",
@@ -2630,6 +2638,14 @@
    "url": "https://www.zonaprop.com.ar/propiedades/clasificado/veclapin-departamento-monoambiente-en-venta-en-palermo-60973259.html",
    "zone": "Palermo Hollywood"
   },
+  "zonaprop:60983921": {
+   "first_seen": "2026-12-30T23:38:14+00:00",
+   "key": "amenabar 1000|129900|51|2",
+   "place": "amenabar 1000|50|2",
+   "price": 129900,
+   "url": "https://www.zonaprop.com.ar/propiedades/clasificado/veclapin-departamento-2-ambientes-con-gran-balcon-en-belgrano-60983921.html",
+   "zone": "Colegiales"
+  },
   "zonaprop:60999923": {
    "first_seen": "2026-12-23T18:26:28+00:00",
    "key": "zabala 3700|136900|52|2",
@@ -2661,6 +2677,14 @@
    "price": 128000,
    "url": "https://www.zonaprop.com.ar/propiedades/clasificado/veclapin-venta-departamento-monoambiente-balcon-colegiales-61036445.html",
    "zone": "Colegiales"
+  },
+  "zonaprop:61056424": {
+   "first_seen": "2026-12-30T23:38:14+00:00",
+   "key": "loyola 1554|139000|62|2",
+   "place": "loyola 1554|60|2",
+   "price": 139000,
+   "url": "https://www.zonaprop.com.ar/propiedades/clasificado/veclapin-2-amb-con-cochera-y-baulera-m-lumin.-loyola-y-61056424.html",
+   "zone": "Chacarita"
   }
  },
  "meta": {
