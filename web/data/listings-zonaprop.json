@@ -1,5 +1,5 @@
 {
- "last_change": "2026-12-30T23:38:14+00:00",
+ "last_change": "2026-12-31T01:33:57+00:00",
  "listings": [
   {
    "active": true,
@@ -2413,7 +2413,7 @@
    "zone": "Barrio Norte"
   },
   {
-   "active": true,
+   "active": false,
    "address": "Fitz Roy al 2400 8 Fte Balcon Super Luminoso",
    "address_unverified": false,
    "air_usd": 0,
@@ -2433,7 +2433,7 @@
    "expensas_ars": 168000,
    "expensas_text": "$ 168.000 Expensas",
    "first_seen": "2026-10-10T14:42:59+00:00",
-   "gone_at": null,
+   "gone_at": "2026-12-31T01:33:57+00:00",
    "id": "zonaprop:58803540",
    "max_offer_usd": null,
    "neto_base_usd": null,
@@ -2605,6 +2605,63 @@
    "vs_median_n": 34,
    "vs_median_pct": -6,
    "zone": "Belgrano",
+   "zone_unverified": false
+  },
+  {
+   "active": true,
+   "address": "Rojas al 1400",
+   "address_unverified": false,
+   "air_usd": null,
+   "ambientes": 2,
+   "antiguedad_years": null,
+   "area": 95.0,
+   "area_covered": null,
+   "area_semi": null,
+   "area_total": 95.0,
+   "blurb": "USD 136.900\n$ 95.000 Expensas\n95 m² tot.\n2 amb.\n1 dorm.\n1 baño\nRojas al 1400\nVilla Crespo, Capital Federal\nVenta 2 ambientes de 95m2 con gran balcón al frente Y terraza al contrafrente en villa crespoespectacular emprendimiento en rojas 1434actualmente con precios de pre-venta! Consulte plan de financiación personalizadolos valores publicados son valores de pago de contado. Comercializando actualmente a valores de preventa rebajados con grandes oportunidades para nuestros inversores. En caso de ",
+   "breakeven_exit_usd_m2": null,
+   "closing_ref_usd": 131561,
+   "cochera": null,
+   "days_seen": 0,
+   "decision": null,
+   "exit_usd_m2": null,
+   "expensas_ars": 95000,
+   "expensas_text": "$ 95.000 Expensas",
+   "first_seen": "2026-12-31T01:33:57+00:00",
+   "gone_at": null,
+   "id": "zonaprop:58910040",
+   "max_offer_usd": null,
+   "neto_base_usd": null,
+   "neto_hard_usd": null,
+   "old_price": null,
+   "photo": "https://imgar.zonapropcdn.com/avisos/1/00/58/91/00/40/720x532/2047635363.jpg",
+   "piso": 7,
+   "price": 136900,
+   "price_drops": 0,
+   "price_history": [
+    {
+     "date": "2026-12-31T01:33:57+00:00",
+     "price": 136900
+    }
+   ],
+   "price_source": "card",
+   "reno_usd_m2": 375,
+   "roi_base": null,
+   "roi_hard": null,
+   "score": -3,
+   "seventy_offer_usd": null,
+   "site": "zonaprop",
+   "tags": [
+    "m² sin verificar",
+    "sobre presupuesto",
+    "metro sospechoso"
+   ],
+   "title": "Venta 2 ambientes de 95m2 con gran balcón al frente Y terraza al contrafrente en villa cre",
+   "url": "https://www.zonaprop.com.ar/propiedades/clasificado/veclapin-venta-departamento-2-ambientes-villa-crespo-58910040.html",
+   "usd_per_m2": 1441,
+   "vs_median_n": 40,
+   "vs_median_pct": -37,
+   "zone": "Villa Crespo",
    "zone_unverified": false
   },
   {
@@ -4123,7 +4180,7 @@
    "zone": ""
   },
   {
-   "active": true,
+   "active": false,
    "address": "Olazabal al 1600",
    "address_unverified": true,
    "air_usd": 49400,
@@ -4143,7 +4200,7 @@
    "expensas_ars": 300000,
    "expensas_text": "$ 300.000 Expensas",
    "first_seen": "2026-10-23T20:47:33+00:00",
-   "gone_at": null,
+   "gone_at": "2026-12-31T01:33:57+00:00",
    "id": "zonaprop:59584479",
    "max_offer_usd": 129114,
    "neto_base_usd": 32711,
@@ -4650,7 +4707,7 @@
    "zone_unverified": false
   },
   {
-   "active": true,
+   "active": false,
    "address": "Uruguay  al 1200",
    "address_unverified": false,
    "air_usd": 23875,
@@ -4670,7 +4727,7 @@
    "expensas_ars": null,
    "expensas_text": "",
    "first_seen": "2026-12-25T00:45:00+00:00",
-   "gone_at": null,
+   "gone_at": "2026-12-31T01:33:57+00:00",
    "id": "zonaprop:59673922",
    "max_offer_usd": 123573,
    "neto_base_usd": 7388,
@@ -15053,7 +15110,7 @@
    "zone_unverified": false
   },
   {
-   "active": true,
+   "active": false,
    "address": "Monroe al 3000 y Av. Ricardo Balbin Belgrano 3 amb",
    "address_unverified": false,
    "air_usd": 31250,
@@ -15073,7 +15130,7 @@
    "expensas_ars": 120000,
    "expensas_text": "$ 120.000 Expensas",
    "first_seen": "2026-11-27T20:29:10+00:00",
-   "gone_at": null,
+   "gone_at": "2026-12-31T01:33:57+00:00",
    "id": "zonaprop:60816604",
    "max_offer_usd": 116080,
    "neto_base_usd": 16282,
