@@ -1,5 +1,5 @@
 {
- "last_change": "2026-12-31T19:13:51+00:00",
+ "last_change": "2027-01-01T01:55:15+00:00",
  "listings": [
   {
    "active": true,
@@ -2413,7 +2413,7 @@
    "zone": "Barrio Norte"
   },
   {
-   "active": true,
+   "active": false,
    "address": "Fitz Roy al 2400 8 Fte Balcon Super Luminoso",
    "address_unverified": false,
    "air_usd": 0,
@@ -2433,7 +2433,7 @@
    "expensas_ars": 168000,
    "expensas_text": "$ 168.000 Expensas",
    "first_seen": "2026-10-10T14:42:59+00:00",
-   "gone_at": null,
+   "gone_at": "2027-01-01T01:55:15+00:00",
    "id": "zonaprop:58803540",
    "max_offer_usd": null,
    "neto_base_usd": null,
@@ -5342,7 +5342,7 @@
    "zone": "Recoleta"
   },
   {
-   "active": false,
+   "active": true,
    "address": "Arévalo 1582",
    "address_unverified": false,
    "air_usd": null,
@@ -5356,13 +5356,13 @@
    "breakeven_exit_usd_m2": null,
    "closing_ref_usd": 126852,
    "cochera": null,
-   "days_seen": 72,
+   "days_seen": 74,
    "decision": null,
    "exit_usd_m2": null,
    "expensas_ars": null,
    "expensas_text": "",
    "first_seen": "2026-10-19T17:41:13+00:00",
-   "gone_at": "2026-12-31T19:13:51+00:00",
+   "gone_at": null,
    "id": "zonaprop:59787908",
    "max_offer_usd": null,
    "neto_base_usd": null,
@@ -5393,7 +5393,7 @@
    "title": "Depto de 3 Ambientes. 1° por escalera. Al frente con Balcón Corrido. Sin expensas. Buen es",
    "url": "https://www.zonaprop.com.ar/propiedades/clasificado/veclapin-depto-3-amb-en-1-por-escalera-al-frente-bcon-59787908.html",
    "usd_per_m2": 2062,
-   "vs_median_n": 9,
+   "vs_median_n": 8,
    "vs_median_pct": -18,
    "zone": "Palermo Hollywood",
    "zone_unverified": false
