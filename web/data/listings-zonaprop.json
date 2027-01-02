@@ -1,5 +1,5 @@
 {
- "last_change": "2027-01-01T19:25:20+00:00",
+ "last_change": "2027-01-02T01:45:19+00:00",
  "listings": [
   {
    "active": true,
@@ -2413,7 +2413,7 @@
    "zone": "Barrio Norte"
   },
   {
-   "active": true,
+   "active": false,
    "address": "Fitz Roy al 2400 8 Fte Balcon Super Luminoso",
    "address_unverified": false,
    "air_usd": 0,
@@ -2433,7 +2433,7 @@
    "expensas_ars": 168000,
    "expensas_text": "$ 168.000 Expensas",
    "first_seen": "2026-10-10T14:42:59+00:00",
-   "gone_at": null,
+   "gone_at": "2027-01-02T01:45:19+00:00",
    "id": "zonaprop:58803540",
    "max_offer_usd": null,
    "neto_base_usd": null,
@@ -4180,7 +4180,7 @@
    "zone": ""
   },
   {
-   "active": true,
+   "active": false,
    "address": "Olazabal al 1600",
    "address_unverified": true,
    "air_usd": 49400,
@@ -4200,7 +4200,7 @@
    "expensas_ars": 300000,
    "expensas_text": "$ 300.000 Expensas",
    "first_seen": "2026-10-23T20:47:33+00:00",
-   "gone_at": null,
+   "gone_at": "2027-01-02T01:45:19+00:00",
    "id": "zonaprop:59584479",
    "max_offer_usd": 129114,
    "neto_base_usd": 32711,
@@ -6520,7 +6520,7 @@
    "zone_unverified": false
   },
   {
-   "active": true,
+   "active": false,
    "address": "Juramento al 1100",
    "address_unverified": false,
    "air_usd": 44525,
@@ -6540,7 +6540,7 @@
    "expensas_ars": 131170,
    "expensas_text": "$ 131.170 Expensas",
    "first_seen": "2026-10-23T20:47:33+00:00",
-   "gone_at": null,
+   "gone_at": "2027-01-02T01:45:19+00:00",
    "id": "zonaprop:60004482",
    "max_offer_usd": 141700,
    "neto_base_usd": 26644,
